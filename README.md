@@ -106,7 +106,7 @@ Scope: **one US state (or one NYC district set), county level, exactly two candi
 3. Edit `config.json` (reference below).
 4. Run `python3 build.py elections/<id>/config.json --gif`. Put a time limit on it (for example `timeout 900`). The six steps are `join, warpack, warprings, lens, warppage, warpverify`. Most states take a few minutes (Wyoming: 111 seconds).
 5. The `warpverify` step must pass. If a county breaks into pieces or a step runs far too long, lower `hex.unit` (for example from 10,000 to 5,000) and rebuild. Idaho ran over 19 minutes at 10,000 and finished in about 220 seconds at 5,000.
-6. The build also regenerates the root gallery (`src/site_index.py`). Check the page at 390 px width, then commit and push.
+6. The build also regenerates the root gallery (`src/site_index.py`), which also writes the link-preview tags (Open Graph and Twitter card) into every page, pointing at that page's share GIF. The GIF opens on the hex map, because most platforms show only the first frame. The gallery's own preview is `media/gallery-preview.gif`, built by `src/media/make-gallery-preview.py`; rebuild it after the state GIFs change. Check the page at 390 px width, then commit and push.
 
 ### Which step picks up which change
 

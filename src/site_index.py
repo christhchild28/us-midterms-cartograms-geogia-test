@@ -15,6 +15,49 @@ for d in sorted(os.listdir(os.path.join(ROOT, 'elections'))):
                       a=c['candidates']['a']['name'], b=c['candidates']['b']['name']))
 
 
+# ---- link previews: Open Graph / Twitter tags so a shared link unfurls as the share GIF ----
+# Every page gets an idempotent block between <!--social--> and <!--/social-->. Image URLs must be absolute, so the
+# public site address lives here (override with "site_url" in gallery.config.json). The ?v= hash makes the platforms
+# fetch a new image when a refresh rebuilds the GIF, instead of showing a cached one.
+import hashlib
+SITE = 'https://christhchild28.github.io/us-midterms-cartograms-geogia-test/'
+_gc_path = os.path.join(ROOT, 'gallery.config.json')
+if os.path.exists(_gc_path): SITE = (json.load(open(_gc_path)).get('site_url') or SITE).rstrip('/') + '/'
+HUB_IMAGE = 'media/gallery-preview.gif'
+
+def social_block(url_path, title, desc, image_path, w=720, h=900):
+    a = lambda v: html.escape(v, quote=True)
+    img = ''
+    if image_path and os.path.exists(os.path.join(ROOT, image_path)):
+        ver = hashlib.md5(open(os.path.join(ROOT, image_path), 'rb').read()).hexdigest()[:8]
+        iu = SITE + image_path + '?v=' + ver
+        mime = 'image/gif' if image_path.endswith('.gif') else 'image/png'
+        img = ('<meta property="og:image" content="%s"><meta property="og:image:type" content="%s"><meta property="og:image:width" content="%d"><meta property="og:image:height" content="%d">'
+               '<meta property="og:image:alt" content="%s"><meta name="twitter:image" content="%s"><meta name="twitter:image:alt" content="%s">') % (a(iu), mime, w, h, a(title), a(iu), a(title))
+    return ('<!--social--><meta property="og:type" content="website"><meta property="og:site_name" content="Land vs people">'
+            '<meta property="og:title" content="%s"><meta property="og:description" content="%s"><meta property="og:url" content="%s">'
+            '<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="%s"><meta name="twitter:description" content="%s">%s<!--/social-->') % (
+            a(title), a(desc), a(SITE + url_path), a(title), a(desc), img)
+
+def upsert_social(t, block, need_description=None):
+    if '<!--social-->' in t:
+        return re.sub(r'<!--social-->.*?<!--/social-->', lambda m: block, t, count=1, flags=re.S)
+    extra = '<meta name="description" content="%s">' % html.escape(need_description, quote=True) if need_description and 'name="description"' not in t else ''
+    return t.replace('</title>', '</title>' + extra + block, 1)
+
+def page_social(d):
+    c = json.load(open(os.path.join(ROOT, 'elections', d, 'config.json'))); r = c['race']
+    yr = (re.findall(r'\d{4}', r.get('date', '')) or [''])[-1]
+    V = (c.get('text') or {}).get('vocab') or {}
+    units = V.get('units', 'counties'); measure = V.get('measure', 'people'); wt = measure if measure != 'residents' else 'people'
+    unit = (c.get('hex') or {}).get('unit', 10000)
+    title = ('%s %s %s: land vs. people' % (c['state']['name'], yr, r['office'])).replace('  ', ' ')
+    desc = '%s vs. %s: the same results drawn by land, then resized by %s. One hexagon = %s %s.' % (
+        c['candidates']['a']['name'], c['candidates']['b']['name'], measure if measure != 'people' else 'population', format(unit, ',d'), wt)
+    gif = 'elections/%s/media/%s.gif' % (d, c['id'])
+    return title, desc, (gif if os.path.exists(os.path.join(ROOT, gif)) else HUB_IMAGE)
+
+
 # ---- gallery theme: decorative background layer, swappable (see src/gallery_themes/README.md) ----
 def load_theme():
     name = None
@@ -164,6 +207,7 @@ q.addEventListener('input',apply);q.addEventListener('keydown',function(e){if(e.
 page = """<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Land vs people: how to read an election map</title>
 <meta name="description" content="County election maps drawn two ways, by land and by people, and a short guide to reading them.">
+@@SOCIAL@@
 <style>
 :root{--bg:#fcfcfb;--ink:#0b0b0b;--ink2:#52514e;--ink3:#75746f;--hair:#e3e2de;--raised:#fff;--n:#e5e3dd;--bm:@BML@;--bd:@BDL@;--rm:@RML@;--rd:@RDL@;--soft:rgba(11,11,11,.05)}
 @media (prefers-color-scheme:dark){:root{--bg:#1a1a19;--ink:#f0efec;--ink2:#c3c2b7;--ink3:#a09f96;--hair:#343432;--raised:#262625;--n:#4a4a46;--bm:@BMD@;--bd:@BDD@;--rm:@RMD@;--rd:@RDD@;--soft:rgba(240,239,236,.07)}}
@@ -360,6 +404,7 @@ for k, v in (('@BML@', BL['mid_l']), ('@BDL@', BL['deep_l']), ('@RML@', RD['mid_
              ('@TOYLAND@', TOY_LAND), ('@TOYLENS@', TOY_LENS), ('@TOYPEOPLE@', TOY_PEOPLE), ('@HEX1@', HEX1), ('@HEX3@', HEX3)):
     page = page.replace(k, v)
 page = page.replace("@@BAND@@", BAND).replace("@@JS@@", BAND_JS).replace("@@THEME_CSS@@", THEME["css"]).replace("@@THEME_TOP@@", THEME["top"]).replace("@@THEME_BOTTOM@@", THEME["bottom"])
+page = page.replace('@@SOCIAL@@', social_block('', 'Land vs people: how to read an election map', 'County election maps for the 2026 U.S. midterms, drawn two ways: by land area and by where people live.', HUB_IMAGE, 1200, 630))
 page = page.replace('</head>', TYPE_HEAD + '<style>' + TYPE_CSS + '</style></head>', 1)
 open(os.path.join(ROOT, 'index.html'), 'w').write(page)
 print('wrote root index.html with', len(items), 'election(s)')
@@ -376,5 +421,8 @@ for i, (d, _) in enumerate(built):
     if 'class="pgl"' not in t:   # upgrade older pages: add the history Back button next to "All elections"
         t = re.sub(r'<nav class="pgnav" aria-label="Elections"><a class="back" href="\.\./\.\./">&larr; All elections</a>(<!--next-->.*?<!--/next-->)</nav>', lambda m: NEW_NAV.replace('<!--next--><!--/next-->', m.group(1)), t, count=1, flags=re.S).replace('.back:hover { color: var(--ink); }', NAV_CSS + '.back:hover { color: var(--ink); }', 1)
     t2 = re.sub(r'<!--next-->.*?<!--/next-->', lambda m: '<!--next-->' + link + '<!--/next-->', t, count=1, flags=re.S)
+    _t, _d, _img = page_social(d)
+    t2 = upsert_social(t2, social_block('elections/%s/' % d, _t, _d, _img))
     if t2 != t0: open(p, 'w').write(t2)
+print('link-preview tags on', len(built), 'page(s) + gallery')
 print('linked next-election on', len(built), 'page(s)')

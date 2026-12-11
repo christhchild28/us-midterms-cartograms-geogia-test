@@ -1,4 +1,4 @@
-// Renders the share GIF/MP4 (720x900, 20 fps). Usage: node capture-gif.js <config.json> [page.html] [out-suffix]
+// Renders the share GIF/MP4 (720x900, 20 fps). The loop opens on the hex (People) map, because link previews show only the first frame. Usage: node capture-gif.js <config.json> [page.html] [out-suffix]
 // Default page is index.html (the warp page); for the older outline-holding page pass outline.html and -outline.
 // Needs: playwright (chromium) and ffmpeg on PATH. Text and colours come from the config and the page's own numbers.
 const { chromium } = require('playwright'); const fs = require('fs'); const path = require('path'); const { execSync } = require('child_process');
@@ -66,13 +66,17 @@ const W = 720, H = 900, STEP = 50, PAGE = process.argv[3] || 'index.html', SUFFI
   await p.evaluate(() => document.querySelector('#lsize button[data-s="2"]').click()); await run(2500);
   await stage(`One hex = ${unit} ${WT}`, CUSTOM ? `${T.pop}% of ${V.measure} came from ${UNS} ${T.a} won.` : `${T.pop}% of ${T.people} live in ${UNS} ${T.a} won.`);
   await p.evaluate(() => window.__ga.setView('pop')); await run(2800);
+  const startAt = n - 1;   // last frame of the People stage (hexagons fully formed, hex caption): the loop STARTS here so link previews, which show only frame 1, show the hex map
   await stage(...S1);
   await p.evaluate(() => window.__ga.setView('land')); await run(1000);
   console.log('frames', n); await b.close();
+  // Rotate the frame order so the file opens on the hex map. The sequence is a loop (Land ... People -> Land), so the rotated loop is still seamless.
+  const rot = path.join(cache, 'frames-rot'); fs.rmSync(rot, { recursive: true, force: true }); fs.mkdirSync(rot, { recursive: true });
+  for (let i = 0; i < n; i++) fs.renameSync(path.join(frames, `f${String((i + startAt) % n).padStart(4, '0')}.png`), path.join(rot, `f${String(i).padStart(4, '0')}.png`));
   const out = path.join(dir, 'media'); fs.mkdirSync(out, { recursive: true });
   const pal = path.join(cache, 'palette.png'), base = path.join(out, cfg.id + SUFFIX);
-  execSync(`ffmpeg -y -loglevel error -framerate 20 -i ${frames}/f%04d.png -vf "palettegen=stats_mode=diff" ${pal}`);
-  execSync(`ffmpeg -y -loglevel error -framerate 20 -i ${frames}/f%04d.png -i ${pal} -lavfi "paletteuse=dither=bayer:bayer_scale=5:diff_mode=rectangle" ${base}.gif`);
-  execSync(`ffmpeg -y -loglevel error -framerate 20 -i ${frames}/f%04d.png -c:v libx264 -preset veryfast -crf 24 -pix_fmt yuv420p -movflags +faststart ${base}.mp4`);
+  execSync(`ffmpeg -y -loglevel error -framerate 20 -i ${rot}/f%04d.png -vf "palettegen=stats_mode=diff" ${pal}`);
+  execSync(`ffmpeg -y -loglevel error -framerate 20 -i ${rot}/f%04d.png -i ${pal} -lavfi "paletteuse=dither=bayer:bayer_scale=5:diff_mode=rectangle" ${base}.gif`);
+  execSync(`ffmpeg -y -loglevel error -framerate 20 -i ${rot}/f%04d.png -c:v libx264 -preset veryfast -crf 24 -pix_fmt yuv420p -movflags +faststart ${base}.mp4`);
   console.log('wrote', base + '.gif', fs.statSync(base + '.gif').size, 'and .mp4', fs.statSync(base + '.mp4').size);
 })();
