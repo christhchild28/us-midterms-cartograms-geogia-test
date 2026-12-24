@@ -42,8 +42,8 @@
   "scale": 1
  },
  "text": {
-  "source": "Results: county returns as published by NBC News (from the Associated Press) on Nov 9, 2026, with about 99% of the expected vote counted. Counts are unofficial until certified. Swing compares with the 2024 presidential county results (two-party share, NBC News/AP). Residents: Census Bureau July 1, 2025 county estimates (Vintage 2025).",
-  "gif_source": "NBC News/AP county results, unofficial \u00b7 Census 2025"
+  "source": "Results: official county results from the Florida Division of Elections (floridaelectionwatch.gov), certified Nov 17, 2026, retrieved Dec 24, 2026. Swing compares with the 2024 presidential county results (two-party share, NBC News/AP). Residents: Census Bureau July 1, 2025 county estimates (Vintage 2025).",
+  "gif_source": "Florida Division of Elections, certified \u00b7 Census 2025"
  },
  "population": {
   "format": "csv",

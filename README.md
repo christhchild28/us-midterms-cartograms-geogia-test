@@ -45,7 +45,7 @@ Generated from the `elections/*/config.json` files on 2026-11-11. Candidate A us
 | California | Governor | Becerra vs Hilton | California SoS | 20,000 | [open](elections/ca-2026-governor/) |
 | Colorado | Governor | Weiser vs Marx | NBC News / AP | 5,000 | [open](elections/co-2026-governor/) |
 | Colorado | Senate | Hickenlooper vs Baisley | NBC News / AP | 5,000 | [open](elections/co-2026-senate/) |
-| Florida | Governor | Jolly vs Donalds | NBC News / AP | 10,000 | [open](elections/fl-2026-governor/) |
+| Florida | Governor | Jolly vs Donalds | Florida Division of Elections (certified) | 10,000 | [open](elections/fl-2026-governor/) |
 | Florida | Senate special | Nixon vs Moody | NBC News / AP | 10,000 | [open](elections/fl-2026-senate/) |
 | Georgia | Governor | Bottoms vs Jackson | NBC News / AP | 10,000 | [open](elections/ga-2026-governor/) |
 | Georgia | Senate | Ossoff vs Collins | Atlanta J-C | 10,000 | [open](elections/ga-2026-senate/) |
@@ -55,14 +55,14 @@ Generated from the `elections/*/config.json` files on 2026-11-11. Candidate A us
 | Illinois | Senate | Stratton vs Tracy | NBC News / AP | 10,000 | [open](elections/il-2026-senate/) |
 | Iowa | Governor | Sand vs Lahn | NBC News / AP | 10,000 | [open](elections/ia-2026-governor/) |
 | Iowa | Senate | Turek vs Hinson | NBC News / AP | 10,000 | [open](elections/ia-2026-senate/) |
-| Kansas | Governor | Holscher vs Masterson | NBC News / AP | 3,000 | [open](elections/ks-2026-governor/) |
+| Kansas | Governor | Holscher vs Masterson | Kansas Secretary of State (certified) | 3,000 | [open](elections/ks-2026-governor/) |
 | Kentucky | Senate | Booker vs Barr | NBC News / AP | 5,000 | [open](elections/ky-2026-senate/) |
-| Louisiana | Senate | Davis vs Letlow | NBC News / AP | 5,000 | [open](elections/la-2026-senate/) |
+| Louisiana | Senate | Davis vs Letlow | Louisiana Secretary of State (official) | 5,000 | [open](elections/la-2026-senate/) |
 | Michigan | Governor | Benson vs James | Michigan SoS | 10,000 | [open](elections/mi-2026-governor/) |
 | Michigan | Senate | El-Sayed vs Rogers | Michigan SoS | 10,000 | [open](elections/mi-2026-senate/) |
 | Minnesota | Governor | Klobuchar vs Demuth | NBC News / AP | 10,000 | [open](elections/mn-2026-governor/) |
 | Minnesota | Senate | Flanagan vs Tafoya | NBC News / AP | 10,000 | [open](elections/mn-2026-senate/) |
-| Mississippi | Senate | Colom vs Hyde-Smith | NBC News / AP | 3,000 | [open](elections/ms-2026-senate/) |
+| Mississippi | Senate | Colom vs Hyde-Smith | Mississippi Secretary of State (certified) | 3,000 | [open](elections/ms-2026-senate/) |
 | Montana | Senate | Bodnar vs Alme | NBC News / AP | 10,000 | [open](elections/mt-2026-senate/) |
 | Nebraska | Governor | Walz vs Pillen | NBC News / AP | 10,000 | [open](elections/ne-2026-governor/) |
 | Nebraska | Senate | Osborn vs Ricketts | NBC News / AP | 10,000 | [open](elections/ne-2026-senate/) |

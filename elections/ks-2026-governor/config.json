@@ -42,8 +42,8 @@
   "scale": 1
  },
  "text": {
-  "source": "Results: county returns as published by NBC News (from the Associated Press) on Nov 14, 2026, with about 98% of the expected vote counted statewide. NBC News projects Cindy Holscher as the winner. Counts are unofficial until certified. Swing compares with the official 2022 Governor county results (two-party share). Residents: Census Bureau July 1, 2025 county estimates (Vintage 2025, table co-est2025-pop-20).",
-  "gif_source": "NBC News/AP county results, unofficial \u00b7 Census 2025"
+  "source": "Results: certified county results from the Kansas Secretary of State (sos.ks.gov), retrieved Dec 24, 2026. The state's precinct file lists one more Holscher vote in Wyandotte County than its certified statewide total allows, so Wyandotte uses the Associated Press count (32,083), which matches that total. Swing compares with the official 2022 Governor county results (two-party share). Residents: Census Bureau July 1, 2025 county estimates (Vintage 2025, table co-est2025-pop-20).",
+  "gif_source": "Kansas Secretary of State, certified \u00b7 Census 2025"
  },
  "population": {
   "format": "csv",
