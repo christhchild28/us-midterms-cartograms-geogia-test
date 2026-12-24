@@ -253,7 +253,7 @@ td.m { font-family: var(--f-mono); }
   <div class="foot">
     <p id="method"></p>
     <p>Results: certified county results from the Mississippi Secretary of State (sos.ms.gov), retrieved Dec 24, 2026. Independent Ty Pinkins (2.1% statewide) is not shown on the map. Swing compares with the official 2020 U.S. Senate county results for the same seat (two-party share). Residents: Census Bureau July 1, 2025 county estimates (Vintage 2025, table co-est2025-pop-28).</p>
-  <!--corr--><p class="corr"><a style="display:inline-block;padding:10px 0;color:inherit" href="https://github.com/christhchild28/us-midterms-cartograms-geogia-test/issues/new?template=correction.yml&amp;race=ms-2026-senate">Report an error</a> · <a style="display:inline-block;padding:10px 0;color:inherit" href="../../errata/">Corrections (2 for this page)</a></p><!--/corr--></div>
+  <!--corr--><p class="corr"><a style="display:inline-block;padding:10px 0;color:inherit" href="https://github.com/christhchild28/us-midterms-cartograms-geogia-test/issues/new?template=correction.yml&amp;race=ms-2026-senate">Report an error</a> · <a style="display:inline-block;padding:10px 0;color:inherit" href="../../errata/">Corrections (4 for this page)</a></p><!--/corr--></div>
 </div>
 
 <script>
@@ -754,10 +754,10 @@ td.m { font-family: var(--f-mono); }
     landW = aW ? tot.landD : 1 - tot.landD, cW = aW ? tot.cD : C.length - tot.cD, popW = aW ? tot.popD / totPop : 1 - tot.popD / totPop,
     vW = Math.max(tot.d, tot.r) / (tot.d + tot.r) * 100, ppl = META.people || (META.state + ' residents');
   var dek = document.getElementById('dek'), parts =
-    landW < .5 ? [
-    ['t', 'Count by land and ' + Lf + ' carried '], ['b', (C.length - cW) + ' of ' + C.length + ' counties'], ['t', ' and ' + pct(1 - landW) + '% of the area. Count by people and ' + Wf + (META.uncalled ? ' leads with ' : ' won with ')], ['b', vW.toFixed(1) + '%'], ['t', ' of ' + (META.voteWord || 'the vote') + ', because ' + pct(popW) + '% of ' + ppl + ' live in the ' + cW + ' counties ' + W + ' carried.']
+    landW < .5 && cW < C.length / 2 ? [
+    ['t', 'Count by land and ' + Lf + ' carried '], ['b', (C.length - cW) + ' of ' + C.length + ' counties'], ['t', ' and ' + pct(1 - landW) + '% of the area. Count by votes and ' + Wf + (META.uncalled ? ' leads with ' : ' won with ')], ['b', vW.toFixed(1) + '%'], ['t', ' of ' + (META.voteWord || 'the two shown candidates’ votes') + '. ' + pct(popW) + '% of ' + ppl + ' live in the ' + cW + ' counties ' + W + ' carried.']
     ] : [
-    ['t', W + ' carried '], ['b', cW + ' of ' + C.length + ' counties'], ['t', ' and ' + pct(landW) + '% of the area, and ' + (META.uncalled ? 'leads with ' : 'won with ')], ['b', vW.toFixed(1) + '%'], ['t', ' of ' + (META.voteWord || 'the vote') + '. ' + pct(popW) + '% of ' + ppl + ' live in the counties ' + W + ' carried.']
+    ['t', W + ' carried '], ['b', cW + ' of ' + C.length + ' counties'], ['t', ' and ' + pct(landW) + '% of the area, and ' + (META.uncalled ? 'leads with ' : 'won with ')], ['b', vW.toFixed(1) + '%'], ['t', ' of ' + (META.voteWord || 'the two shown candidates’ votes') + '. ' + pct(popW) + '% of ' + ppl + ' live in the counties ' + W + ' carried.']
     ];
   parts.forEach(function (p) { if (p[0] === 'b') { var b = document.createElement('b'); b.textContent = p[1]; dek.appendChild(b); } else dek.appendChild(document.createTextNode(p[1])); });
   document.getElementById('method').textContent = 'The cartogram uses hexpack: ' + fmt(D.N) + ' hexagons (one per ' + fmt(D.unit) + ' residents, at least one per county) are laid out along the population-warped county shapes so that every county is one connected piece. ' + D.stats.kept + ' of the ' + D.stats.real + ' county borders on the real map are still shared borders here (' + pct(D.stats.kept / D.stats.real) + '%). The misses are mostly tiny rural counties with one or two hexagons, which cannot touch all of their neighbors. In Lens view the warp is a density-equalizing flow computed for each lens position, so counties stretch and compress without overlapping.';

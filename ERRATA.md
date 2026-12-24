@@ -4,6 +4,26 @@ Generated from `errata/errata.json`. Do not edit by hand.
 
 - 2026-11-12: Page banners for roster gaps were removed. Every page still shows the "On the ballot" card with the full count, and each gap is still listed here. Banners return for any entry that sets banner or is S1 and open.
 
+## E-2026-011 The introduction gave a reason that the numbers do not prove
+
+2026-12-24 · Corrected (S3, corrections) · pages: az-2026-governor, co-2026-governor, co-2026-senate, ga-2026-governor, ga-2026-senate, ia-2026-governor, ia-2026-senate, il-2026-governor, il-2026-senate, ks-2026-governor, mi-2026-governor, mi-2026-senate, mn-2026-governor, mn-2026-senate, ms-2026-senate, nc-2026-senate, nm-2026-governor, nm-2026-senate, nv-2026-governor, ny-2026-governor, oh-2026-governor, or-2026-governor, or-2026-senate, pa-2026-governor, tx-2026-senate, wi-2026-governor
+
+**Wrong.** On pages where the losing candidate carried more land, the introduction said the winner won "because" a given share of residents live in the counties the winner carried. That share describes where people live. It does not prove why someone won. In Mississippi the share was 46%, less than half, so the sentence contradicted itself. The New Mexico Senate page also presented Larry Marker as the winner by land, although he carried fewer counties than Ben Ray Luján and the land split about evenly.
+
+**Done.** The introductions now state the share as a separate fact, and say "count by votes" instead of "count by people". New Mexico Senate now leads with the counties Luján carried. No vote counts changed because of this correction.
+
+**Catch.** The page now contrasts land with votes only when the losing candidate carried both more land and more counties. The wording no longer claims a cause.
+
+## E-2026-010 Kansas governor and Mississippi Senate: the maps showed older votes than their source note said
+
+2026-12-24 · Corrected (S1, corrections) · pages: ks-2026-governor, ms-2026-senate
+
+**Wrong.** Both pages said their counts were from Nov 14, 2026, but the maps, county cards and headline shares used an earlier count. Kansas showed Holscher 551,250 and Masterson 543,612 (50.3% to 49.7%). Mississippi showed Colom 467,930 and Hyde-Smith 465,356 (50.1% to 49.9%). The winners shown were correct. The "On the ballot" card was also missing from both pages, and Mississippi called its two-candidate share a share of "the vote".
+
+**Done.** Both pages now use final state results: Holscher 562,367 and Masterson 551,225 (50.5% to 49.5%); Colom 480,153 and Hyde-Smith 472,122 (50.4% to 49.6% of the votes for those two). The ballot cards are back, and Mississippi's share is labeled correctly.
+
+**Catch.** The map keeps its own copy of the votes, and the Nov 14 update did not change it. The corrections check now compares that copy with the results file, county by county, on every page and fails if they differ.
+
 ## E-2026-009 Michigan governor: the ballot count was too high
 
 2026-11-12 · Corrected (S2, corrections) · pages: mi-2026-governor

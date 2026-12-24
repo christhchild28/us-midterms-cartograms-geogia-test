@@ -84,10 +84,6 @@
           "Every district, sized by its votes"
         ],
         [
-          "Count by people and ",
-          "Count by votes and "
-        ],
-        [
           "Lens warps the map by population",
           "Lens warps the map by votes cast"
         ],

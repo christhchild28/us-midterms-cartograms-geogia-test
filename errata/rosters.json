@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-12",
+ "checked": "2026-12-24",
  "note": "Derived from errata/evidence by src/roster_resolve.py. Do not edit by hand.",
  "races": {
   "al-2026-governor": {
@@ -268,13 +268,13 @@
   "ks-2026-governor": {
    "total": 2,
    "omitted": null,
-   "src": "https://ent.sos.ks.gov/kssos_ent.html",
+   "src": "https://sos.ks.gov/elections/26elec/2026-General-Election-Official-Vote-Totals.pdf",
    "publisher": "Kansas Secretary of State",
    "tier": 1,
    "confidence": "confirmed",
-   "as_of": "2026-11-12",
-   "retrieved": "2026-11-12",
-   "caveat": "Unofficial election night results, 4168 of 4168 precincts",
+   "as_of": "2026-12-24",
+   "retrieved": "2026-12-24",
+   "caveat": "2026 General Election, Official Vote Totals",
    "conflicts": []
   },
   "ky-2026-senate": {

@@ -42,7 +42,7 @@
   "scale": 1
  },
  "text": {
-  "source": "Results: certified county results from the Kansas Secretary of State (sos.ks.gov), retrieved Dec 24, 2026. The state's precinct file lists one more Holscher vote in Wyandotte County than its certified statewide total allows, so Wyandotte uses the Associated Press count (32,083), which matches that total. Swing compares with the official 2022 Governor county results (two-party share). Residents: Census Bureau July 1, 2025 county estimates (Vintage 2025, table co-est2025-pop-20).",
+  "source": "Results: certified county results from the Kansas Secretary of State (sos.ks.gov), retrieved Dec 24, 2026. One exception: the state's precinct file gives Holscher 32,084 votes in Wyandotte County, one more than the certified statewide total supports. We use the Associated Press count of 32,083, which matches that total. Swing compares with the official 2022 Governor county results (two-party share). Residents: Census Bureau July 1, 2025 county estimates (Vintage 2025, table co-est2025-pop-20).",
   "gif_source": "Kansas Secretary of State, certified \u00b7 Census 2025"
  },
  "population": {

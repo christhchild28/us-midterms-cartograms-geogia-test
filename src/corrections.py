@@ -3,7 +3,7 @@
   python3 src/corrections.py drafts  lists things a human should review (source conflicts, stale or missing rosters). Publishes nothing
   python3 src/corrections.py check   fails on a page note with no entry, or an entry naming a missing page
 """
-import json, os, re, sys, html
+import csv, json, os, re, sys, html
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 E = json.load(open(os.path.join(ROOT, 'errata', 'errata.json')))
 ENT = E['entries']; SITE = E['site']; REPO = E['repo']
@@ -25,6 +25,15 @@ ROS = _safe('rosters.json', {'checked': '', 'races': {}, 'unresolved': {}})
 FACTS = _safe('facts.json', {'races': {}})['races']
 races = sorted(d for d in os.listdir(os.path.join(ROOT, 'elections')) if os.path.exists(os.path.join(ROOT, 'elections', d, 'index.html')))
 
+def votes_mismatch(r):
+    """The map keeps its own copy of the votes. Compare it, county by county, with results.csv. Returns a message, or None if they match."""
+    d = os.path.join(ROOT, 'elections', r); rc = json.load(open(os.path.join(d, 'config.json')))['results']
+    t = open(os.path.join(d, 'index.html'), encoding='utf-8').read(); i = t.find('"counties":[{"name"')
+    if i < 0: return '%s: no county data found in index.html' % r
+    page = sorted((c['d'], c['r']) for c in json.JSONDecoder().raw_decode(t, i + len('"counties":'))[0])
+    rows = sorted((int(float(x[rc['a_col']])), int(float(x[rc['b_col']]))) for x in csv.DictReader(open(os.path.join(d, rc['file']), encoding='utf-8')))
+    return None if page == rows else '%s: votes in index.html differ from %s (page %s, file %s)' % (r, rc['file'], tuple(map(sum, zip(*page))), tuple(map(sum, zip(*rows))))
+
 def check():
     bad = []
     for e in ENT:
@@ -39,6 +48,9 @@ def check():
         elif (q.get('n_omitted', len(q.get('omitted') or [])) > 0) and not any(r in e['races'] for e in ENT): bad.append(r + ' omits candidates but has no errata entry')
     for e in ENT:
         if e.get('kind') not in KINDS: bad.append('%s needs kind error or design' % e['id'])
+    for r in races:
+        m = votes_mismatch(r)
+        if m: bad.append(m)
     ids = [e['id'] for e in ENT]
     if len(ids) != len(set(ids)): bad.append('duplicate entry id')
     return bad
@@ -205,6 +217,7 @@ def inject_roster():
         t = re.sub(r'<!--cmp-->.*?<!--/cmp-->', '', t, flags=re.S)
         VW = 'the vote' if complete else 'the two shown candidates\u2019 votes'
         t = re.sub(r"\['t', ' of (?:the vote|the two shown candidates\u2019 votes|the two-candidate vote)", "['t', ' of " + VW, t)
+        t = re.sub(r"\(META\.voteWord \|\| '[^']*'\)", "(META.voteWord || '" + VW + "')", t)   # pages built from the newer template
         t = t.replace('"voteWord": "the two-candidate vote"', '"voteWord": "the two shown candidates\u2019 votes"')
         t = re.sub(r'<!--ballot-->.*?<!--/ballot-->', '', t, flags=re.S)
         t = t.replace('<div class="bars" id="bars"></div>', '<div class="bars" id="bars"></div>' + ballot_card(r), 1)

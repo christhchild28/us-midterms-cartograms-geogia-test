@@ -251,7 +251,7 @@ td.m { font-family: var(--f-mono); }
   <div class="foot">
     <p id="method"></p>
     <p>Results: county returns as published by NBC News (from the Associated Press) on Nov 9, 2026, with about 99% of the expected vote counted. Counts are unofficial until certified. Swing compares with the 2024 presidential county results (two-party share, NBC News/AP). Residents: Census Bureau July 1, 2025 county estimates (Vintage 2025).</p>
-  <!--corr--><p class="corr"><a style="display:inline-block;padding:10px 0;color:inherit" href="https://github.com/christhchild28/us-midterms-cartograms-geogia-test/issues/new?template=correction.yml&amp;race=mn-2026-governor">Report an error</a> · <a style="display:inline-block;padding:10px 0;color:inherit" href="../../errata/">Corrections (2 for this page)</a></p><!--/corr--></div>
+  <!--corr--><p class="corr"><a style="display:inline-block;padding:10px 0;color:inherit" href="https://github.com/christhchild28/us-midterms-cartograms-geogia-test/issues/new?template=correction.yml&amp;race=mn-2026-governor">Report an error</a> · <a style="display:inline-block;padding:10px 0;color:inherit" href="../../errata/">Corrections (3 for this page)</a></p><!--/corr--></div>
 </div>
 
 <script>
@@ -752,8 +752,8 @@ td.m { font-family: var(--f-mono); }
     landW = aW ? tot.landD : 1 - tot.landD, cW = aW ? tot.cD : C.length - tot.cD, popW = aW ? tot.popD / totPop : 1 - tot.popD / totPop,
     vW = Math.max(tot.d, tot.r) / (tot.d + tot.r) * 100, ppl = META.people || (META.state + ' residents');
   var dek = document.getElementById('dek'), parts =
-    landW < .5 ? [
-    ['t', 'Count by land and ' + Lf + ' carried '], ['b', (C.length - cW) + ' of ' + C.length + ' counties'], ['t', ' and ' + pct(1 - landW) + '% of the area. Count by people and ' + Wf + (META.uncalled ? ' leads with ' : ' won with ')], ['b', vW.toFixed(1) + '%'], ['t', ' of the two shown candidates’ votes, because ' + pct(popW) + '% of ' + ppl + ' live in the ' + cW + ' counties ' + W + ' carried.']
+    landW < .5 && cW < C.length / 2 ? [
+    ['t', 'Count by land and ' + Lf + ' carried '], ['b', (C.length - cW) + ' of ' + C.length + ' counties'], ['t', ' and ' + pct(1 - landW) + '% of the area. Count by votes and ' + Wf + (META.uncalled ? ' leads with ' : ' won with ')], ['b', vW.toFixed(1) + '%'], ['t', ' of the two shown candidates’ votes. ' + pct(popW) + '% of ' + ppl + ' live in the ' + cW + ' counties ' + W + ' carried.']
     ] : [
     ['t', W + ' carried '], ['b', cW + ' of ' + C.length + ' counties'], ['t', ' and ' + pct(landW) + '% of the area, and ' + (META.uncalled ? 'leads with ' : 'won with ')], ['b', vW.toFixed(1) + '%'], ['t', ' of the two shown candidates’ votes. ' + pct(popW) + '% of ' + ppl + ' live in the counties ' + W + ' carried.']
     ];
