@@ -284,6 +284,37 @@
    "done": "The introductions now state the share as a separate fact, and say \"count by votes\" instead of \"count by people\". New Mexico Senate now leads with the counties Luján carried. No vote counts changed because of this correction.",
    "prevent": "The page now contrasts land with votes only when the losing candidate carried both more land and more counties. The wording no longer claims a cause.",
    "kind": "error"
+  },
+  {
+   "id": "E-2026-012",
+   "date": "2026-12-24",
+   "severity": "S2",
+   "status": "corrected",
+   "races": [
+    "il-2026-governor",
+    "il-2026-senate"
+   ],
+   "found_by": "certified results refresh",
+   "title": "Illinois: the maps used 2019 populations, but the note said 2025",
+   "wrong": "Both Illinois pages said residents came from the Census Bureau's July 1, 2025 estimates. The county sizes, hexagons and resident shares were built from older 2019 figures (12,671,821 people instead of 12,719,141). The share GIFs said Census 2019.",
+   "done": "Both maps were redrawn from the 2025 estimates, and the share GIFs now say Census 2025.",
+   "prevent": "The refresh now compares the populations stored in each map with the page's population file and stops if they differ. On this check, all other pages matched.",
+   "kind": "error"
+  },
+  {
+   "id": "E-2026-013",
+   "date": "2026-12-24",
+   "severity": "S2",
+   "status": "corrected",
+   "races": [
+    "az-2026-governor"
+   ],
+   "found_by": "certified results refresh",
+   "title": "Arizona governor: Risa Lombardo was given the wrong party",
+   "wrong": "The source note called Risa Lombardo an independent. She was the Green Party candidate. The note also did not name Teri Hourihan of the No Labels Party.",
+   "done": "The note now names both candidates with their parties. The map data was not affected by this error.",
+   "prevent": "Party labels in source notes are checked against the state election office's candidate list when a page is refreshed.",
+   "kind": "error"
   }
  ],
  "email_live": false,

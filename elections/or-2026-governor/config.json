@@ -42,8 +42,8 @@
   "scale": 1
  },
  "text": {
-  "source": "Results: county returns as published by NBC News (from the Associated Press) on Nov 9, 2026, with only about 92% of the expected vote counted (Oregon counts mail ballots for days, so totals will still move). Counts are unofficial until certified. Swing compares with the 2024 presidential county results (two-party share, NBC News/AP). Residents: Census Bureau July 1, 2025 county estimates (Vintage 2025).",
-  "gif_source": "NBC News/AP county results, unofficial \u00b7 Census 2025"
+  "source": "Results: official county results from the Oregon Secretary of State's abstract of votes, retrieved Dec 24, 2026. Pacific Green candidate Brett Smith (2.9% statewide) and write-ins are not shown. Swing compares with the 2024 presidential county results (two-party share, NBC News/AP). Residents: Census Bureau July 1, 2025 county estimates (Vintage 2025).",
+  "gif_source": "Oregon Secretary of State, official \u00b7 Census 2025"
  },
  "population": {
   "format": "csv",

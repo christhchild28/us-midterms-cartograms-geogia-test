@@ -39,10 +39,10 @@ Generated from the `elections/*/config.json` files on 2026-11-11. Candidate A us
 |---|---|---|---|---|---|
 | Alabama | Governor | Jones vs Tuberville | NBC News / AP | 5,000 | [open](elections/al-2026-governor/) |
 | Alabama | Senate | Wess vs Moore | NBC News / AP | 5,000 | [open](elections/al-2026-senate/) |
-| Arizona | Governor | Hobbs vs Biggs | NBC News / AP | 10,000 | [open](elections/az-2026-governor/) |
+| Arizona | Governor | Hobbs vs Biggs | Arizona Secretary of State (official) | 10,000 | [open](elections/az-2026-governor/) |
 | Arkansas | Governor | Love vs Huckabee Sanders | NBC News / AP | 10,000 | [open](elections/ar-2026-governor/) |
 | Arkansas | Senate | Shoffner vs Cotton | NBC News / AP | 10,000 | [open](elections/ar-2026-senate/) |
-| California | Governor | Becerra vs Hilton | California SoS | 20,000 | [open](elections/ca-2026-governor/) |
+| California | Governor | Becerra vs Hilton | California Secretary of State (certified) | 20,000 | [open](elections/ca-2026-governor/) |
 | Colorado | Governor | Weiser vs Marx | NBC News / AP | 5,000 | [open](elections/co-2026-governor/) |
 | Colorado | Senate | Hickenlooper vs Baisley | NBC News / AP | 5,000 | [open](elections/co-2026-senate/) |
 | Florida | Governor | Jolly vs Donalds | Florida Division of Elections (certified) | 10,000 | [open](elections/fl-2026-governor/) |
@@ -51,8 +51,8 @@ Generated from the `elections/*/config.json` files on 2026-11-11. Candidate A us
 | Georgia | Senate | Ossoff vs Collins | Atlanta J-C | 10,000 | [open](elections/ga-2026-senate/) |
 | Idaho | Governor | Pickens vs Little | NBC News / AP | 5,000 | [open](elections/id-2026-governor/) |
 | Idaho | Senate | Achilles vs Risch | NBC News / AP | 5,000 | [open](elections/id-2026-senate/) |
-| Illinois | Governor | Pritzker vs Bailey | NBC News / AP | 10,000 | [open](elections/il-2026-governor/) |
-| Illinois | Senate | Stratton vs Tracy | NBC News / AP | 10,000 | [open](elections/il-2026-senate/) |
+| Illinois | Governor | Pritzker vs Bailey | Illinois State Board of Elections (certified) | 10,000 | [open](elections/il-2026-governor/) |
+| Illinois | Senate | Stratton vs Tracy | Illinois State Board of Elections (certified) | 10,000 | [open](elections/il-2026-senate/) |
 | Iowa | Governor | Sand vs Lahn | NBC News / AP | 10,000 | [open](elections/ia-2026-governor/) |
 | Iowa | Senate | Turek vs Hinson | NBC News / AP | 10,000 | [open](elections/ia-2026-senate/) |
 | Kansas | Governor | Holscher vs Masterson | Kansas Secretary of State (certified) | 3,000 | [open](elections/ks-2026-governor/) |
@@ -66,20 +66,20 @@ Generated from the `elections/*/config.json` files on 2026-11-11. Candidate A us
 | Montana | Senate | Bodnar vs Alme | NBC News / AP | 10,000 | [open](elections/mt-2026-senate/) |
 | Nebraska | Governor | Walz vs Pillen | NBC News / AP | 10,000 | [open](elections/ne-2026-governor/) |
 | Nebraska | Senate | Osborn vs Ricketts | NBC News / AP | 10,000 | [open](elections/ne-2026-senate/) |
-| Nevada | Governor | Aaron Ford vs Lombardo | NBC News / AP | 5,000 | [open](elections/nv-2026-governor/) |
-| New Jersey | Senate | Booker vs Murphy | NBC News / AP | 10,000 | [open](elections/nj-2026-senate/) |
+| Nevada | Governor | Aaron Ford vs Lombardo | Nevada Secretary of State (official) | 5,000 | [open](elections/nv-2026-governor/) |
+| New Jersey | Senate | Booker vs Murphy | New Jersey Division of Elections (official) | 10,000 | [open](elections/nj-2026-senate/) |
 | New Mexico | Governor | Haaland vs Hull | NBC News / AP | 3,000 | [open](elections/nm-2026-governor/) |
 | New Mexico | Senate | Luján vs Marker | NBC News / AP | 3,000 | [open](elections/nm-2026-senate/) |
-| New York | Governor | Hochul vs Blakeman | NY State BOE | 20,000 | [open](elections/ny-2026-governor/) |
+| New York | Governor | Hochul vs Blakeman | New York State Board of Elections (certified) | 20,000 | [open](elections/ny-2026-governor/) |
 | New York City | Governor, by Assembly district | Hochul vs Blakeman | NYC BOE | 2,500 votes | [open](elections/nyc-ad-2026-governor/) |
 | New York City | Governor, by council district | Hochul vs Blakeman | NYC BOE | 2,500 votes | [open](elections/nyc-council-2026-governor/) |
 | North Carolina | Senate | Cooper vs Whatley | NBC News / AP | 10,000 | [open](elections/nc-2026-senate/) |
 | North Dakota | House (at-large) | Hammer vs Fedorchak | NBC News / AP | 2,000 | [open](elections/nd-2026-house/) |
-| Ohio | Governor | Acton vs Ramaswamy | Ohio SoS | 10,000 | [open](elections/oh-2026-governor/) |
+| Ohio | Governor | Acton vs Ramaswamy | Ohio Secretary of State (official) | 10,000 | [open](elections/oh-2026-governor/) |
 | Oklahoma | Governor | Munson vs Mazzei | NBC News / AP | 5,000 | [open](elections/ok-2026-governor/) |
 | Oklahoma | Senate | Thomas vs Hern | NBC News / AP | 5,000 | [open](elections/ok-2026-senate/) |
-| Oregon | Governor | Kotek vs Drazan | NBC News / AP | 10,000 | [open](elections/or-2026-governor/) |
-| Oregon | Senate | Merkley vs Smith | NBC News / AP | 10,000 | [open](elections/or-2026-senate/) |
+| Oregon | Governor | Kotek vs Drazan | Oregon Secretary of State (official) | 10,000 | [open](elections/or-2026-governor/) |
+| Oregon | Senate | Merkley vs Smith | Oregon Secretary of State (official) | 10,000 | [open](elections/or-2026-senate/) |
 | Pennsylvania | Governor | Shapiro vs Garrity | Pennsylvania DoS | 10,000 | [open](elections/pa-2026-governor/) |
 | South Carolina | Governor | Johnson vs Wilson | NBC News / AP | 10,000 | [open](elections/sc-2026-governor/) |
 | South Carolina | Senate | Andrews vs Graham | NBC News / AP | 10,000 | [open](elections/sc-2026-senate/) |

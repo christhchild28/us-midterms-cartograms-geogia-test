@@ -31,6 +31,22 @@
    ],
    "exhaustive": true,
    "caveat": "Unofficial election-night results, 15/15 counties; write-ins not counted"
+  },
+  {
+   "tier": 1,
+   "publisher": "Arizona Secretary of State",
+   "url": "https://app.enhancedvoting.com/results/public/Arizona/elections/110326GeneralElection/ballot-items/248c0000-c0a3-7204-3acd-08df11bc03cf",
+   "as_of": "2026-12-24",
+   "retrieved": "2026-12-24",
+   "total": 4,
+   "names": [
+    "Katie Hobbs (D)",
+    "Andy Biggs (R)",
+    "Risa Lombardo (GRN)",
+    "Teri Hourihan (NOL)"
+   ],
+   "exhaustive": true,
+   "caveat": "Official results; write-ins not counted"
   }
  ]
 }

@@ -27,6 +27,20 @@
    ],
    "exhaustive": true,
    "caveat": "Election-night results page; lists two candidates, with party lines combined per candidate"
+  },
+  {
+   "tier": 1,
+   "publisher": "New York State Board of Elections",
+   "url": "https://elections.ny.gov/system/files/documents/2026/12/2026%20GE%20Accessible%20Results%20CERTIFIED%2012092026.xlsx",
+   "as_of": "2026-12-24",
+   "retrieved": "2026-12-24",
+   "total": 2,
+   "names": [
+    "Kathy Hochul (D)",
+    "Bruce Blakeman (R)"
+   ],
+   "exhaustive": true,
+   "caveat": "Certified results, with party lines combined per candidate"
   }
  ]
 }

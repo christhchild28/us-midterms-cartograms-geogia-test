@@ -29,6 +29,21 @@
    ],
    "exhaustive": true,
    "caveat": "Unofficial results updated 11/12/2026 9:00 AM PT; write-ins not counted"
+  },
+  {
+   "tier": 1,
+   "publisher": "Oregon Secretary of State",
+   "url": "https://sos.oregon.gov/elections/Documents/statistics/2026-November-General-Election-Official-Results.pdf",
+   "as_of": "2026-12-24",
+   "retrieved": "2026-12-24",
+   "total": 3,
+   "names": [
+    "Tina Kotek (D)",
+    "Christine Drazan (R)",
+    "Brett Smith (Pacific Green)"
+   ],
+   "exhaustive": true,
+   "caveat": "2026 General Election Official Results"
   }
  ]
 }

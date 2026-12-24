@@ -42,8 +42,8 @@
   "scale": 1
  },
  "text": {
-  "source": "Results: county returns as published by NBC News (from the Associated Press) on Nov 7, 2026, with about 95.8% of the expected vote counted statewide. Counts are unofficial and some counties, such as Alexander and Vermilion, had reported less of their vote. Swing compares with the 2022 governor county results (two-party share), from Wikipedia's county tables, which match the official statewide totals. Residents: Census Bureau July 1, 2025 county estimates (Vintage 2025, table co-est2025-pop-17).",
-  "gif_source": "NBC News/AP county results, unofficial \u00b7 Census 2019"
+  "source": "Results: official county results from the Illinois State Board of Elections, certified Dec 4, 2026, retrieved Dec 24, 2026. Independent Collin Corbett (3.4% statewide) and write-ins are not shown. Swing compares with the 2022 governor county results (two-party share), from Wikipedia's county tables, which match the official statewide totals. Residents: Census Bureau July 1, 2025 county estimates (Vintage 2025, table co-est2025-pop-17).",
+  "gif_source": "Illinois State Board of Elections, certified \u00b7 Census 2025"
  },
  "prior": {
   "file": "prior.csv",

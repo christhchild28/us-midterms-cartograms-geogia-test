@@ -4,6 +4,26 @@ Generated from `errata/errata.json`. Do not edit by hand.
 
 - 2026-11-12: Page banners for roster gaps were removed. Every page still shows the "On the ballot" card with the full count, and each gap is still listed here. Banners return for any entry that sets banner or is S1 and open.
 
+## E-2026-013 Arizona governor: Risa Lombardo was given the wrong party
+
+2026-12-24 · Corrected (S2, corrections) · pages: az-2026-governor
+
+**Wrong.** The source note called Risa Lombardo an independent. She was the Green Party candidate. The note also did not name Teri Hourihan of the No Labels Party.
+
+**Done.** The note now names both candidates with their parties. The map data was not affected by this error.
+
+**Catch.** Party labels in source notes are checked against the state election office's candidate list when a page is refreshed.
+
+## E-2026-012 Illinois: the maps used 2019 populations, but the note said 2025
+
+2026-12-24 · Corrected (S2, corrections) · pages: il-2026-governor, il-2026-senate
+
+**Wrong.** Both Illinois pages said residents came from the Census Bureau's July 1, 2025 estimates. The county sizes, hexagons and resident shares were built from older 2019 figures (12,671,821 people instead of 12,719,141). The share GIFs said Census 2019.
+
+**Done.** Both maps were redrawn from the 2025 estimates, and the share GIFs now say Census 2025.
+
+**Catch.** The refresh now compares the populations stored in each map with the page's population file and stops if they differ. On this check, all other pages matched.
+
 ## E-2026-011 The introduction gave a reason that the numbers do not prove
 
 2026-12-24 · Corrected (S3, corrections) · pages: az-2026-governor, co-2026-governor, co-2026-senate, ga-2026-governor, ga-2026-senate, ia-2026-governor, ia-2026-senate, il-2026-governor, il-2026-senate, ks-2026-governor, mi-2026-governor, mi-2026-senate, mn-2026-governor, mn-2026-senate, ms-2026-senate, nc-2026-senate, nm-2026-governor, nm-2026-senate, nv-2026-governor, ny-2026-governor, oh-2026-governor, or-2026-governor, or-2026-senate, pa-2026-governor, tx-2026-senate, wi-2026-governor

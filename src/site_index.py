@@ -377,7 +377,7 @@ footer b{color:var(--ink)}
 <h2>Four things to try</h2>
 <ol class="steps">
 <li><div><h3>Switch the view</h3><p>Start in Land, then flip to People and watch the shapes morph.</p></div><div class="mock"><span class="seg"><span>Land</span><span>Lens</span><span class="on">People</span></span></div></li>
-<li><div><h3>Tap a county</h3><p>A card shows the winner, the margin, its share of the state's land and of its people. On phones it slides up from the bottom.</p></div><div class="mock cardm"><h4>Essex</h4><small>Booker +64</small><div class="mini"><span>Land area</span><span class="t"><i style="width:2%;background:var(--bd)"></i></span><b>1.7%</b></div><div class="mini"><span>People</span><span class="t"><i style="width:9.4%;background:var(--bd)"></i></span><b>9.4%</b></div></div></li>
+<li><div><h3>Tap a county</h3><p>A card shows the winner, the margin, its share of the state's land and of its people. On phones it slides up from the bottom.</p></div><div class="mock cardm"><h4>Essex</h4><small>Booker +65</small><div class="mini"><span>Land area</span><span class="t"><i style="width:2%;background:var(--bd)"></i></span><b>1.7%</b></div><div class="mini"><span>People</span><span class="t"><i style="width:9.4%;background:var(--bd)"></i></span><b>9.4%</b></div></div></li>
 <li><div><h3>Tap several counties to compare</h3><p>In Land view, each county you tap opens up and gets a chip. Tap a chip to jump between them. The line under the chips adds them up. <b style="color:var(--ink)">Revert all</b> puts everything back.</p></div><div class="mock"><div class="chipm"><span><i style="background:var(--bm)"></i>Bergen</span><span class="on"><i style="background:var(--bm)"></i>Middlesex</span><span><i style="background:var(--rm)"></i>Ocean</span></div><div class="sum" style="margin:0"><span>3 counties hold <b>16.9%</b> of the land and <b>26.5%</b> of the people</span><u>Revert all</u></div></div></li>
 <li><div><h3>Change what the colors mean</h3><p>Winner shows who won. Swing shows who gained ground.</p></div><div class="mock"><span class="seg"><span class="on">Winner</span><span>Swing vs 2020 Senate</span></span></div></li>
 </ol>
@@ -387,7 +387,7 @@ footer b{color:var(--ink)}
 <p class="kick">Good to know</p>
 <h2>Fine print</h2>
 <div class="fine">
-<p><b>Most counts are unofficial.</b> Many come from the Associated Press via NBC News, and can change once states certify them. Florida governor, Kansas governor, Louisiana Senate and Mississippi Senate use final state results. Each page names its source.</p>
+<p><b>Most counts are unofficial.</b> Many come from the Associated Press via NBC News, and can change once states certify them. Pages for Arizona, California, Illinois, Kansas, Louisiana, Mississippi, Nevada, New Jersey, New York, Ohio and Oregon use final state results, and so does Florida governor. The New York City pages still use election-night counts. Each page names its source.</p>
 <p><b>Shares are two-party.</b> Each map compares the top two candidates. Independents and write-ins are left out.</p>
 <p><b>The People map bends the borders.</b> Each page reports how many real county borders survive. States with one giant city lose more, and evenly spread states like New Jersey keep almost all.</p>
 <p><b>Residents are Census estimates</b> for July 1, 2025, not voter counts.</p>

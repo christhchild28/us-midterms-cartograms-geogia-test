@@ -23,6 +23,20 @@
    ],
    "exhaustive": true,
    "caveat": "Unofficial results, 23,860 of 23,860 precincts partially reporting"
+  },
+  {
+   "tier": 1,
+   "publisher": "California Secretary of State",
+   "url": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/complete-sov.pdf",
+   "as_of": "2026-12-24",
+   "retrieved": "2026-12-24",
+   "total": 2,
+   "names": [
+    "Xavier Becerra (D)",
+    "Steve Hilton (R)"
+   ],
+   "exhaustive": true,
+   "caveat": "Statement of Vote, November 3, 2026"
   }
  ]
 }

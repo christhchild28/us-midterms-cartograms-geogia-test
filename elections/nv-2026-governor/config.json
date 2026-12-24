@@ -43,8 +43,8 @@
   "scale": 1
  },
  "text": {
-  "source": "Results: county returns as published by NBC News (from the Associated Press) on Nov 7, 2026, with about 94% of the expected vote counted statewide. Counts are unofficial until certified. Shares are two-party (Aaron Ford vs. Joe Lombardo); independent Danielle Ford and 'None of These Candidates' are left out. Swing compares with the 2022 Governor county results (two-party share). Residents: Census Bureau July 1, 2025 county estimates (Vintage 2025, table co-est2025-pop-32).",
-  "gif_source": "NBC News/AP county results, unofficial \u00b7 Census 2025"
+  "source": "Results: official county results from the Nevada Secretary of State (silverstateelection.nv.gov), last updated Dec 17, 2026, retrieved Dec 24, 2026. Shares are two-party (Aaron Ford vs. Joe Lombardo); Danielle Ford, who ran with no party, and 'None of These Candidates' are left out. Swing compares with the 2022 Governor county results (two-party share). Residents: Census Bureau July 1, 2025 county estimates (Vintage 2025, table co-est2025-pop-32).",
+  "gif_source": "Nevada Secretary of State, official \u00b7 Census 2025"
  },
  "population": {
   "format": "csv",

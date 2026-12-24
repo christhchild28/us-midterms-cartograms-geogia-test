@@ -34,6 +34,17 @@ def votes_mismatch(r):
     rows = sorted((int(float(x[rc['a_col']])), int(float(x[rc['b_col']]))) for x in csv.DictReader(open(os.path.join(d, rc['file']), encoding='utf-8')))
     return None if page == rows else '%s: votes in index.html differ from %s (page %s, file %s)' % (r, rc['file'], tuple(map(sum, zip(*page))), tuple(map(sum, zip(*rows))))
 
+def population_mismatch(r):
+    """The map keeps its own copy of each county's population. Compare it with the page's population file."""
+    d = os.path.join(ROOT, 'elections', r); pc = json.load(open(os.path.join(d, 'config.json'))).get('population') or {}
+    f = os.path.join(d, pc.get('file') or '')
+    if not pc.get('file') or not os.path.exists(f): return None
+    want = {x[pc['fips_col']].split('.')[0].zfill(5): int(float(x[pc['pop_col']])) for x in csv.DictReader(open(f, encoding='utf-8'))}
+    t = open(os.path.join(d, 'index.html'), encoding='utf-8').read(); i = t.find('"counties":[{"name"')
+    if i < 0: return None
+    n = sum(want.get(c['fips']) != c['pop'] for c in json.JSONDecoder().raw_decode(t, i + len('"counties":'))[0])
+    return '%s: %d populations in index.html differ from %s' % (r, n, pc['file']) if n else None
+
 def check():
     bad = []
     for e in ENT:
@@ -50,6 +61,8 @@ def check():
         if e.get('kind') not in KINDS: bad.append('%s needs kind error or design' % e['id'])
     for r in races:
         m = votes_mismatch(r)
+        if m: bad.append(m)
+        m = population_mismatch(r)
         if m: bad.append(m)
     ids = [e['id'] for e in ENT]
     if len(ids) != len(set(ids)): bad.append('duplicate entry id')

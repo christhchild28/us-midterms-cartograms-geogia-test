@@ -29,6 +29,21 @@
    ],
    "exhaustive": true,
    "caveat": "Unofficial results; write-ins (WI) not counted"
+  },
+  {
+   "tier": 1,
+   "publisher": "Ohio Secretary of State",
+   "url": "https://data.ohiosos.gov/portal/past-election-results?election=2026",
+   "as_of": "2026-12-24",
+   "retrieved": "2026-12-24",
+   "total": 3,
+   "names": [
+    "Amy Acton (D)",
+    "Vivek Ramaswamy (R)",
+    "Don Kissick (L)"
+   ],
+   "exhaustive": true,
+   "caveat": "General Official Canvass; write-ins (WI) not counted"
   }
  ]
 }
