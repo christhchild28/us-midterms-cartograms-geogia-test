@@ -24,6 +24,21 @@
    ],
    "exhaustive": true,
    "caveat": "Official ballot: Paxton, Talarico, Brown; 4 certified write-ins not counted"
+  },
+  {
+   "tier": 1,
+   "publisher": "Texas Secretary of State",
+   "url": "https://www.sos.texas.gov/sites/default/files/form-library/documents/county-by-county-canvass-report-nov-3-2026-general-elec.pdf",
+   "as_of": "2026-12-26",
+   "retrieved": "2026-12-26",
+   "total": 3,
+   "names": [
+    "Ken Paxton (REP)",
+    "James Talarico (DEM)",
+    "Ted Brown (LIB)"
+   ],
+   "exhaustive": true,
+   "caveat": "Official canvass; 4 certified write-ins not counted"
   }
  ]
 }

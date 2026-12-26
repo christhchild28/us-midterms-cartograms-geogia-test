@@ -315,6 +315,21 @@
    "done": "The note now names both candidates with their parties. The map data was not affected by this error.",
    "prevent": "Party labels in source notes are checked against the state election office's candidate list when a page is refreshed.",
    "kind": "error"
+  },
+  {
+   "id": "E-2026-014",
+   "date": "2026-12-26",
+   "severity": "S2",
+   "status": "corrected",
+   "races": [
+    "tx-2026-senate"
+   ],
+   "found_by": "certified results refresh",
+   "title": "Texas Senate: Ted Brown was given the wrong party",
+   "wrong": "The source note called Ted Brown an independent. He was the Libertarian Party candidate.",
+   "done": "The note now gives his party as Libertarian. The map data was not affected by this error.",
+   "prevent": "Party labels in source notes are checked against the state's official results when a page is refreshed.",
+   "kind": "error"
   }
  ],
  "email_live": false,

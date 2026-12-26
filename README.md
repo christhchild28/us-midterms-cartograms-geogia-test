@@ -47,8 +47,8 @@ Generated from the `elections/*/config.json` files on 2026-11-11. Candidate A us
 | Colorado | Senate | Hickenlooper vs Baisley | NBC News / AP | 5,000 | [open](elections/co-2026-senate/) |
 | Florida | Governor | Jolly vs Donalds | Florida Division of Elections (certified) | 10,000 | [open](elections/fl-2026-governor/) |
 | Florida | Senate special | Nixon vs Moody | NBC News / AP | 10,000 | [open](elections/fl-2026-senate/) |
-| Georgia | Governor | Bottoms vs Jackson | NBC News / AP | 10,000 | [open](elections/ga-2026-governor/) |
-| Georgia | Senate | Ossoff vs Collins | Atlanta J-C | 10,000 | [open](elections/ga-2026-senate/) |
+| Georgia | Governor | Bottoms vs Jackson | Georgia SoS (certified) | 10,000 | [open](elections/ga-2026-governor/) |
+| Georgia | Senate | Ossoff vs Collins | Georgia SoS (certified) | 10,000 | [open](elections/ga-2026-senate/) |
 | Idaho | Governor | Pickens vs Little | NBC News / AP | 5,000 | [open](elections/id-2026-governor/) |
 | Idaho | Senate | Achilles vs Risch | NBC News / AP | 5,000 | [open](elections/id-2026-senate/) |
 | Illinois | Governor | Pritzker vs Bailey | Illinois State Board of Elections (certified) | 10,000 | [open](elections/il-2026-governor/) |
@@ -58,8 +58,8 @@ Generated from the `elections/*/config.json` files on 2026-11-11. Candidate A us
 | Kansas | Governor | Holscher vs Masterson | Kansas Secretary of State (certified) | 3,000 | [open](elections/ks-2026-governor/) |
 | Kentucky | Senate | Booker vs Barr | NBC News / AP | 5,000 | [open](elections/ky-2026-senate/) |
 | Louisiana | Senate | Davis vs Letlow | Louisiana Secretary of State (official) | 5,000 | [open](elections/la-2026-senate/) |
-| Michigan | Governor | Benson vs James | Michigan SoS | 10,000 | [open](elections/mi-2026-governor/) |
-| Michigan | Senate | El-Sayed vs Rogers | Michigan SoS | 10,000 | [open](elections/mi-2026-senate/) |
+| Michigan | Governor | Benson vs James | Michigan SoS (certified) | 10,000 | [open](elections/mi-2026-governor/) |
+| Michigan | Senate | El-Sayed vs Rogers | Michigan SoS (certified) | 10,000 | [open](elections/mi-2026-senate/) |
 | Minnesota | Governor | Klobuchar vs Demuth | NBC News / AP | 10,000 | [open](elections/mn-2026-governor/) |
 | Minnesota | Senate | Flanagan vs Tafoya | NBC News / AP | 10,000 | [open](elections/mn-2026-senate/) |
 | Mississippi | Senate | Colom vs Hyde-Smith | Mississippi Secretary of State (certified) | 3,000 | [open](elections/ms-2026-senate/) |
@@ -80,14 +80,14 @@ Generated from the `elections/*/config.json` files on 2026-11-11. Candidate A us
 | Oklahoma | Senate | Thomas vs Hern | NBC News / AP | 5,000 | [open](elections/ok-2026-senate/) |
 | Oregon | Governor | Kotek vs Drazan | Oregon Secretary of State (official) | 10,000 | [open](elections/or-2026-governor/) |
 | Oregon | Senate | Merkley vs Smith | Oregon Secretary of State (official) | 10,000 | [open](elections/or-2026-senate/) |
-| Pennsylvania | Governor | Shapiro vs Garrity | Pennsylvania DoS | 10,000 | [open](elections/pa-2026-governor/) |
+| Pennsylvania | Governor | Shapiro vs Garrity | Pennsylvania DoS (certified) | 10,000 | [open](elections/pa-2026-governor/) |
 | South Carolina | Governor | Johnson vs Wilson | NBC News / AP | 10,000 | [open](elections/sc-2026-governor/) |
 | South Carolina | Senate | Andrews vs Graham | NBC News / AP | 10,000 | [open](elections/sc-2026-senate/) |
 | South Dakota | Governor | Ahlers vs Rhoden | NBC News / AP | 10,000 | [open](elections/sd-2026-governor/) |
 | South Dakota | Senate | Bengs vs Rounds | NBC News / AP | 10,000 | [open](elections/sd-2026-senate/) |
 | Tennessee | Governor | Green vs Blackburn | NBC News / AP | 10,000 | [open](elections/tn-2026-governor/) |
 | Tennessee | Senate | Bradshaw vs Hagerty | NBC News / AP | 10,000 | [open](elections/tn-2026-senate/) |
-| Texas | Senate | Talarico vs Paxton | Texas Tribune | 20,000 | [open](elections/tx-2026-senate/) |
+| Texas | Senate | Talarico vs Paxton | Texas SoS (official) | 20,000 | [open](elections/tx-2026-senate/) |
 | Wisconsin | Governor | Crowley vs Tiffany | NBC News / AP | 10,000 | [open](elections/wi-2026-governor/) |
 | Wyoming | Governor | Casner vs Barlow | NBC News / AP | 10,000 | [open](elections/wy-2026-governor/) |
 | Wyoming | Senate | Byrd vs Hageman | NBC News / AP | 10,000 | [open](elections/wy-2026-senate/) |

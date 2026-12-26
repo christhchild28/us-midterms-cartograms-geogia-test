@@ -42,8 +42,8 @@
   "node": 0.14
  },
  "text": {
-  "source": "Results: county returns from the Texas Tribune live results feed (Associated Press data) with 99% of precincts reporting on Nov 5, 2026, unofficial until canvassed. The AP has called the race for Talarico. Independent Ted Brown (1.9%) is not shown. Swing compares with the official 2024 U.S. Senate county results from the Texas Secretary of State (two-party share). Residents: Census Bureau July 1, 2025 county estimates (Vintage 2025).",
-  "gif_source": "Texas Tribune/AP county results · Census 2025"
+  "source": "Results: official county results from the Texas Secretary of State's canvass, dated Dec 2, 2026, retrieved Dec 26, 2026. Libertarian Ted Brown (1.9% statewide) and write-in candidates are not shown. Swing compares with the official 2024 U.S. Senate county results from the Texas Secretary of State (two-party share). Residents: Census Bureau July 1, 2025 county estimates (Vintage 2025).",
+  "gif_source": "Texas Secretary of State, official canvass · Census 2025"
  },
  "population": {
   "format": "csv",

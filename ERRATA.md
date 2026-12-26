@@ -4,6 +4,16 @@ Generated from `errata/errata.json`. Do not edit by hand.
 
 - 2026-11-12: Page banners for roster gaps were removed. Every page still shows the "On the ballot" card with the full count, and each gap is still listed here. Banners return for any entry that sets banner or is S1 and open.
 
+## E-2026-014 Texas Senate: Ted Brown was given the wrong party
+
+2026-12-26 · Corrected (S2, corrections) · pages: tx-2026-senate
+
+**Wrong.** The source note called Ted Brown an independent. He was the Libertarian Party candidate.
+
+**Done.** The note now gives his party as Libertarian. The map data was not affected by this error.
+
+**Catch.** Party labels in source notes are checked against the state's official results when a page is refreshed.
+
 ## E-2026-013 Arizona governor: Risa Lombardo was given the wrong party
 
 2026-12-24 · Corrected (S2, corrections) · pages: az-2026-governor

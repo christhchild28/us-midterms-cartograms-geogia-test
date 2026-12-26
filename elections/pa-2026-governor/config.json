@@ -40,8 +40,8 @@
   "scale": 1
  },
  "text": {
-  "source": "Results: unofficial county returns from the Pennsylvania Department of State (electionreturns.pa.gov), retrieved Nov 5, 2026, before counties certify. Garrity conceded on election night. Swing compares with the official 2022 governor county results from the Pennsylvania Department of State (two-party share). Residents: Census Bureau July 1, 2025 county estimates (Vintage 2025).",
-  "gif_source": "PA Dept. of State county returns, unofficial · Census 2025"
+  "source": "Results: official county returns from the Pennsylvania Department of State (electionreturns.pa.gov), certified Dec 8, 2026, retrieved Dec 26, 2026. Libertarian Ken Krawchuk (1.3% statewide) is not shown. Swing compares with the official 2022 governor county results from the Pennsylvania Department of State (two-party share). Residents: Census Bureau July 1, 2025 county estimates (Vintage 2025).",
+  "gif_source": "Pennsylvania Department of State, official · Census 2025"
  },
  "population": {
   "format": "csv",

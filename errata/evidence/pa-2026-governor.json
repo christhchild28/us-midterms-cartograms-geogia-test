@@ -29,6 +29,21 @@
    ],
    "exhaustive": true,
    "caveat": "Unofficial returns"
+  },
+  {
+   "tier": 1,
+   "publisher": "Pennsylvania Department of State",
+   "url": "https://www.electionreturns.pa.gov/",
+   "as_of": "2026-12-26",
+   "retrieved": "2026-12-26",
+   "total": 3,
+   "names": [
+    "Josh Shapiro (DEM)",
+    "Stacy Garrity (REP)",
+    "Ken Krawchuk (LIB)"
+   ],
+   "exhaustive": true,
+   "caveat": "Official returns"
   }
  ]
 }

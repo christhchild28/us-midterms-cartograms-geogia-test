@@ -25,6 +25,23 @@
     "Douglas Campbell (Green)"
    ],
    "exhaustive": true
+  },
+  {
+   "tier": 1,
+   "publisher": "Michigan Secretary of State",
+   "url": "https://mvic.sos.state.mi.us/votehistory/Index",
+   "as_of": "2026-12-26",
+   "retrieved": "2026-12-26",
+   "total": 5,
+   "names": [
+    "Jocelyn Benson",
+    "John James",
+    "Anthony Hudson (Libertarian)",
+    "Donna Brandenburg (U.S. Taxpayers)",
+    "Douglas Campbell (Green)"
+   ],
+   "exhaustive": true,
+   "caveat": "Certified results; write-ins not counted"
   }
  ]
 }
