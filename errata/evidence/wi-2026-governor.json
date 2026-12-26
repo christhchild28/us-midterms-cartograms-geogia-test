@@ -28,6 +28,20 @@
    ],
    "exhaustive": true,
    "caveat": "Candidates on Ballot list: Total Number of GOVERNOR Candidates 2; write-ins not counted"
+  },
+  {
+   "tier": 1,
+   "publisher": "Wisconsin Elections Commission",
+   "url": "https://elections.wi.gov/election-result/november-3-2026-general-election-results",
+   "as_of": "2026-12-26",
+   "retrieved": "2026-12-26",
+   "total": 2,
+   "names": [
+    "Tom Tiffany (Republican)",
+    "David Crowley (Democratic)"
+   ],
+   "exhaustive": true,
+   "caveat": "Final results; write-ins not counted"
   }
  ]
 }

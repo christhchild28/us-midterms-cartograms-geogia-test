@@ -31,6 +31,22 @@
    ],
    "exhaustive": true,
    "caveat": "Unofficial results."
+  },
+  {
+   "tier": 1,
+   "publisher": "Nebraska Secretary of State",
+   "url": "https://electionresults.nebraska.gov/resultsSW.aspx?type=SW&map=CTY",
+   "as_of": "2026-12-26",
+   "retrieved": "2026-12-26",
+   "total": 4,
+   "names": [
+    "Jim Pillen",
+    "Lynne Walz",
+    "Rick Beard (Legal Marijuana Now)",
+    "Brett Lindstrom (America First)"
+   ],
+   "exhaustive": true,
+   "caveat": "Final results; write-ins not counted"
   }
  ]
 }

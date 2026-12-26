@@ -29,6 +29,21 @@
    ],
    "exhaustive": true,
    "caveat": "Election night reporting site run for the Secretary of State"
+  },
+  {
+   "tier": 1,
+   "publisher": "Arkansas Secretary of State",
+   "url": "https://arkansas.tally-enr.com/",
+   "as_of": "2026-12-26",
+   "retrieved": "2026-12-26",
+   "total": 3,
+   "names": [
+    "Tom Cotton",
+    "Hallie Shoffner",
+    "Jeff Wadlin (Libertarian)"
+   ],
+   "exhaustive": true,
+   "caveat": "Final results; write-ins not counted"
   }
  ]
 }

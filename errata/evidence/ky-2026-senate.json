@@ -29,6 +29,21 @@
    ],
    "exhaustive": true,
    "caveat": "Unofficial results updated 11/12/2026 11:45 AM; write-ins not counted"
+  },
+  {
+   "tier": 1,
+   "publisher": "Kentucky State Board of Elections",
+   "url": "https://elect.ky.gov/results/2020-2029/Documents/2026%20General%20Certification%20of%20Vote%20Totals%20Final.pdf",
+   "as_of": "2026-12-26",
+   "retrieved": "2026-12-26",
+   "total": 3,
+   "names": [
+    "Andy Barr (REP)",
+    "Charles Booker (DEM)",
+    "Christopher Campbell (KEN)"
+   ],
+   "exhaustive": true,
+   "caveat": "Final results; write-ins not counted"
   }
  ]
 }

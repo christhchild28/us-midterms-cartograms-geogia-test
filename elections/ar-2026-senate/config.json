@@ -42,8 +42,8 @@
   "scale": 1
  },
  "text": {
-  "source": "Results: county returns as published by NBC News (from the Associated Press) on Nov 9, 2026, with 97% to 99% of the expected vote counted. Counts are unofficial until certified. Swing compares with the 2024 presidential county results (two-party share, NBC News/AP). Residents: Census Bureau July 1, 2025 county estimates (Vintage 2025).",
-  "gif_source": "NBC News/AP county results, unofficial \u00b7 Census 2025"
+  "source": "Results: county results from the Associated Press, as published by NBC News, retrieved Dec 26, 2026. They add up exactly to the statewide totals from the Arkansas Secretary of State, marked official and last updated Nov 24, 2026. Libertarian Jeff Wadlin (3.3% statewide) is not shown. Swing compares with the 2024 presidential county results (two-party share, NBC News/AP). Residents: Census Bureau July 1, 2025 county estimates (Vintage 2025).",
+  "gif_source": "AP county results, matching official state totals \u00b7 Census 2025"
  },
  "population": {
   "format": "csv",

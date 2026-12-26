@@ -40,55 +40,55 @@ Generated from the `elections/*/config.json` files on 2026-11-11. Candidate A us
 | Alabama | Governor | Jones vs Tuberville | NBC News / AP | 5,000 | [open](elections/al-2026-governor/) |
 | Alabama | Senate | Wess vs Moore | NBC News / AP | 5,000 | [open](elections/al-2026-senate/) |
 | Arizona | Governor | Hobbs vs Biggs | Arizona Secretary of State (official) | 10,000 | [open](elections/az-2026-governor/) |
-| Arkansas | Governor | Love vs Huckabee Sanders | NBC News / AP | 10,000 | [open](elections/ar-2026-governor/) |
-| Arkansas | Senate | Shoffner vs Cotton | NBC News / AP | 10,000 | [open](elections/ar-2026-senate/) |
+| Arkansas | Governor | Love vs Huckabee Sanders | AP, matches Arkansas SoS (official) | 10,000 | [open](elections/ar-2026-governor/) |
+| Arkansas | Senate | Shoffner vs Cotton | AP, matches Arkansas SoS (official) | 10,000 | [open](elections/ar-2026-senate/) |
 | California | Governor | Becerra vs Hilton | California Secretary of State (certified) | 20,000 | [open](elections/ca-2026-governor/) |
-| Colorado | Governor | Weiser vs Marx | NBC News / AP | 5,000 | [open](elections/co-2026-governor/) |
-| Colorado | Senate | Hickenlooper vs Baisley | NBC News / AP | 5,000 | [open](elections/co-2026-senate/) |
+| Colorado | Governor | Weiser vs Marx | Colorado SoS (certified) | 5,000 | [open](elections/co-2026-governor/) |
+| Colorado | Senate | Hickenlooper vs Baisley | Colorado SoS (certified) | 5,000 | [open](elections/co-2026-senate/) |
 | Florida | Governor | Jolly vs Donalds | Florida Division of Elections (certified) | 10,000 | [open](elections/fl-2026-governor/) |
 | Florida | Senate special | Nixon vs Moody | NBC News / AP | 10,000 | [open](elections/fl-2026-senate/) |
 | Georgia | Governor | Bottoms vs Jackson | Georgia SoS (certified) | 10,000 | [open](elections/ga-2026-governor/) |
 | Georgia | Senate | Ossoff vs Collins | Georgia SoS (certified) | 10,000 | [open](elections/ga-2026-senate/) |
-| Idaho | Governor | Pickens vs Little | NBC News / AP | 5,000 | [open](elections/id-2026-governor/) |
-| Idaho | Senate | Achilles vs Risch | NBC News / AP | 5,000 | [open](elections/id-2026-senate/) |
+| Idaho | Governor | Pickens vs Little | Idaho SoS (certified) | 5,000 | [open](elections/id-2026-governor/) |
+| Idaho | Senate | Achilles vs Risch | Idaho SoS (certified) | 5,000 | [open](elections/id-2026-senate/) |
 | Illinois | Governor | Pritzker vs Bailey | Illinois State Board of Elections (certified) | 10,000 | [open](elections/il-2026-governor/) |
 | Illinois | Senate | Stratton vs Tracy | Illinois State Board of Elections (certified) | 10,000 | [open](elections/il-2026-senate/) |
 | Iowa | Governor | Sand vs Lahn | Iowa SoS (certified) | 10,000 | [open](elections/ia-2026-governor/) |
 | Iowa | Senate | Turek vs Hinson | Iowa SoS (certified) | 10,000 | [open](elections/ia-2026-senate/) |
 | Kansas | Governor | Holscher vs Masterson | Kansas Secretary of State (certified) | 3,000 | [open](elections/ks-2026-governor/) |
-| Kentucky | Senate | Booker vs Barr | NBC News / AP | 5,000 | [open](elections/ky-2026-senate/) |
+| Kentucky | Senate | Booker vs Barr | AP, matches Kentucky SBE (certified) | 5,000 | [open](elections/ky-2026-senate/) |
 | Louisiana | Senate | Davis vs Letlow | Louisiana Secretary of State (official) | 5,000 | [open](elections/la-2026-senate/) |
 | Michigan | Governor | Benson vs James | Michigan SoS (certified) | 10,000 | [open](elections/mi-2026-governor/) |
 | Michigan | Senate | El-Sayed vs Rogers | Michigan SoS (certified) | 10,000 | [open](elections/mi-2026-senate/) |
 | Minnesota | Governor | Klobuchar vs Demuth | Minnesota SoS (certified) | 10,000 | [open](elections/mn-2026-governor/) |
 | Minnesota | Senate | Flanagan vs Tafoya | Minnesota SoS (certified) | 10,000 | [open](elections/mn-2026-senate/) |
 | Mississippi | Senate | Colom vs Hyde-Smith | Mississippi Secretary of State (certified) | 3,000 | [open](elections/ms-2026-senate/) |
-| Montana | Senate | Bodnar vs Alme | NBC News / AP | 10,000 | [open](elections/mt-2026-senate/) |
-| Nebraska | Governor | Walz vs Pillen | NBC News / AP | 10,000 | [open](elections/ne-2026-governor/) |
-| Nebraska | Senate | Osborn vs Ricketts | NBC News / AP | 10,000 | [open](elections/ne-2026-senate/) |
+| Montana | Senate | Bodnar vs Alme | AP, matches Montana SoS (final) | 10,000 | [open](elections/mt-2026-senate/) |
+| Nebraska | Governor | Walz vs Pillen | AP, matches Nebraska SoS (certified) | 10,000 | [open](elections/ne-2026-governor/) |
+| Nebraska | Senate | Osborn vs Ricketts | AP, matches Nebraska SoS (certified) | 10,000 | [open](elections/ne-2026-senate/) |
 | Nevada | Governor | Aaron Ford vs Lombardo | Nevada Secretary of State (official) | 5,000 | [open](elections/nv-2026-governor/) |
 | New Jersey | Senate | Booker vs Murphy | New Jersey Division of Elections (official) | 10,000 | [open](elections/nj-2026-senate/) |
-| New Mexico | Governor | Haaland vs Hull | NBC News / AP | 3,000 | [open](elections/nm-2026-governor/) |
-| New Mexico | Senate | Luján vs Marker | NBC News / AP | 3,000 | [open](elections/nm-2026-senate/) |
+| New Mexico | Governor | Haaland vs Hull | AP, matches New Mexico SoS (certified) | 3,000 | [open](elections/nm-2026-governor/) |
+| New Mexico | Senate | Luján vs Marker | AP, matches New Mexico SoS (certified) | 3,000 | [open](elections/nm-2026-senate/) |
 | New York | Governor | Hochul vs Blakeman | New York State Board of Elections (certified) | 20,000 | [open](elections/ny-2026-governor/) |
 | New York City | Governor, by Assembly district | Hochul vs Blakeman | NYC BOE (final) | 2,500 votes | [open](elections/nyc-ad-2026-governor/) |
 | New York City | Governor, by council district | Hochul vs Blakeman | NYC BOE (final) | 2,500 votes | [open](elections/nyc-council-2026-governor/) |
 | North Carolina | Senate | Cooper vs Whatley | North Carolina SBE (certified) | 10,000 | [open](elections/nc-2026-senate/) |
-| North Dakota | House (at-large) | Hammer vs Fedorchak | NBC News / AP | 2,000 | [open](elections/nd-2026-house/) |
+| North Dakota | House (at-large) | Hammer vs Fedorchak | AP, matches North Dakota SoS (certified) | 2,000 | [open](elections/nd-2026-house/) |
 | Ohio | Governor | Acton vs Ramaswamy | Ohio Secretary of State (official) | 10,000 | [open](elections/oh-2026-governor/) |
-| Oklahoma | Governor | Munson vs Mazzei | NBC News / AP | 5,000 | [open](elections/ok-2026-governor/) |
-| Oklahoma | Senate | Thomas vs Hern | NBC News / AP | 5,000 | [open](elections/ok-2026-senate/) |
+| Oklahoma | Governor | Munson vs Mazzei | AP, matches Oklahoma Election Board (official) | 5,000 | [open](elections/ok-2026-governor/) |
+| Oklahoma | Senate | Thomas vs Hern | AP, matches Oklahoma Election Board (official) | 5,000 | [open](elections/ok-2026-senate/) |
 | Oregon | Governor | Kotek vs Drazan | Oregon Secretary of State (official) | 10,000 | [open](elections/or-2026-governor/) |
 | Oregon | Senate | Merkley vs Smith | Oregon Secretary of State (official) | 10,000 | [open](elections/or-2026-senate/) |
 | Pennsylvania | Governor | Shapiro vs Garrity | Pennsylvania DoS (certified) | 10,000 | [open](elections/pa-2026-governor/) |
 | South Carolina | Governor | Johnson vs Wilson | South Carolina Election Commission (official) | 10,000 | [open](elections/sc-2026-governor/) |
 | South Carolina | Senate | Andrews vs Graham | South Carolina Election Commission (official) | 10,000 | [open](elections/sc-2026-senate/) |
-| South Dakota | Governor | Ahlers vs Rhoden | NBC News / AP | 10,000 | [open](elections/sd-2026-governor/) |
-| South Dakota | Senate | Bengs vs Rounds | NBC News / AP | 10,000 | [open](elections/sd-2026-senate/) |
+| South Dakota | Governor | Ahlers vs Rhoden | AP, matches South Dakota SoS (certified) | 10,000 | [open](elections/sd-2026-governor/) |
+| South Dakota | Senate | Bengs vs Rounds | AP, matches South Dakota SoS (certified) | 10,000 | [open](elections/sd-2026-senate/) |
 | Tennessee | Governor | Green vs Blackburn | NBC News / AP | 10,000 | [open](elections/tn-2026-governor/) |
 | Tennessee | Senate | Bradshaw vs Hagerty | NBC News / AP | 10,000 | [open](elections/tn-2026-senate/) |
 | Texas | Senate | Talarico vs Paxton | Texas SoS (official) | 20,000 | [open](elections/tx-2026-senate/) |
-| Wisconsin | Governor | Crowley vs Tiffany | NBC News / AP | 10,000 | [open](elections/wi-2026-governor/) |
+| Wisconsin | Governor | Crowley vs Tiffany | Wisconsin Elections Commission (certified) | 10,000 | [open](elections/wi-2026-governor/) |
 | Wyoming | Governor | Casner vs Barlow | NBC News / AP | 10,000 | [open](elections/wy-2026-governor/) |
 | Wyoming | Senate | Byrd vs Hageman | NBC News / AP | 10,000 | [open](elections/wy-2026-senate/) |
 

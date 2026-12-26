@@ -183,13 +183,13 @@
   "ia-2026-governor": {
    "total": 2,
    "omitted": null,
-   "src": "https://sos.iowa.gov/sites/default/files/2026-08/2026%20General%20-%20Candidate%20List%20Database%20-%20All%20Elections_0.pdf",
+   "src": "https://electionresults.iowa.gov/IA/127077/",
    "publisher": "Iowa Secretary of State",
    "tier": 1,
    "confidence": "confirmed",
-   "as_of": "2026-08-14",
-   "retrieved": "2026-11-12",
-   "caveat": "List last updated 8/14/2026",
+   "as_of": "2026-12-26",
+   "retrieved": "2026-12-26",
+   "caveat": "Certified results; write-ins not counted",
    "conflicts": []
   },
   "ia-2026-senate": {
@@ -197,13 +197,13 @@
    "omitted": [
     "Thomas Laehn (Libertarian)"
    ],
-   "src": "https://sos.iowa.gov/sites/default/files/2026-08/2026%20General%20-%20Candidate%20List%20Database%20-%20All%20Elections_0.pdf",
+   "src": "https://electionresults.iowa.gov/IA/127077/",
    "publisher": "Iowa Secretary of State",
    "tier": 1,
    "confidence": "confirmed",
-   "as_of": "2026-08-14",
-   "retrieved": "2026-11-12",
-   "caveat": "List last updated 8/14/2026",
+   "as_of": "2026-12-26",
+   "retrieved": "2026-12-26",
+   "caveat": "Certified results; write-ins not counted",
    "conflicts": []
   },
   "id-2026-governor": {
@@ -348,13 +348,13 @@
    "omitted": [
     "Steven Young (Green)"
    ],
-   "src": "https://www.sos.mn.gov/elections-voting/election-results/2026/2026-general-election-results/",
+   "src": "https://electionresults.sos.mn.gov/",
    "publisher": "Minnesota Secretary of State",
    "tier": 1,
    "confidence": "confirmed",
-   "as_of": "2026-11-09",
-   "retrieved": "2026-11-12",
-   "caveat": "Unofficial results as of 11/9/2026; write-ins not counted",
+   "as_of": "2026-12-26",
+   "retrieved": "2026-12-26",
+   "caveat": "Certified results; write-ins not counted",
    "conflicts": []
   },
   "mn-2026-senate": {
@@ -363,13 +363,13 @@
     "Marisa Simonetti (Independent)",
     "Rebecca Whiting (Libertarian)"
    ],
-   "src": "https://www.sos.mn.gov/elections-voting/election-results/2026/2026-general-election-results/",
+   "src": "https://electionresults.sos.mn.gov/",
    "publisher": "Minnesota Secretary of State",
    "tier": 1,
    "confidence": "confirmed",
-   "as_of": "2026-11-09",
-   "retrieved": "2026-11-12",
-   "caveat": "Unofficial results as of 11/9/2026; write-ins not counted",
+   "as_of": "2026-12-26",
+   "retrieved": "2026-12-26",
+   "caveat": "Certified results; write-ins not counted",
    "conflicts": []
   },
   "ms-2026-senate": {
@@ -407,13 +407,13 @@
     "Shannon Bray (LIB)",
     "Michael Dublin (GRE)"
    ],
-   "src": "https://dl.ncsbe.gov/Elections/2026/Candidate%20Filing/2026_general_candidate_list_by_contest_federal_and_state.pdf",
+   "src": "https://er.ncsbe.gov/",
    "publisher": "North Carolina State Board of Elections",
    "tier": 1,
    "confidence": "confirmed",
-   "as_of": "2026-10-13",
-   "retrieved": "2026-11-12",
-   "caveat": "General candidate list by contest, report dated Oct 13 2026",
+   "as_of": "2026-12-26",
+   "retrieved": "2026-12-26",
+   "caveat": "Certified results",
    "conflicts": [
     {
      "publisher": "Ballotpedia",
@@ -662,13 +662,13 @@
     "Michael Addison (United Citizens)",
     "Walid Hakim (Green)"
    ],
-   "src": "https://www.enr-scvotes.org/SC/127300/web.345435/#/summary",
+   "src": "https://www.enr-scvotes.org/SC/127300/web.345435/",
    "publisher": "South Carolina Election Commission",
    "tier": 1,
    "confidence": "confirmed",
-   "as_of": "2026-11-10",
-   "retrieved": "2026-11-12",
-   "caveat": "Official results page, 46 of 46 counties reporting; candidates are those listed on the results, plus write-ins.",
+   "as_of": "2026-12-26",
+   "retrieved": "2026-12-26",
+   "caveat": "Official results; write-ins not counted",
    "conflicts": []
   },
   "sc-2026-senate": {
@@ -677,13 +677,13 @@
     "Kasie Whitener (Libertarian)",
     "Mark Hackett (Constitution)"
    ],
-   "src": "https://www.enr-scvotes.org/SC/127300/web.345435/#/summary",
+   "src": "https://www.enr-scvotes.org/SC/127300/web.345435/",
    "publisher": "South Carolina Election Commission",
    "tier": 1,
    "confidence": "confirmed",
-   "as_of": "2026-11-10",
-   "retrieved": "2026-11-12",
-   "caveat": "Official results page, 46 of 46 counties reporting; candidates are those listed on the results, plus write-ins.",
+   "as_of": "2026-12-26",
+   "retrieved": "2026-12-26",
+   "caveat": "Official results; write-ins not counted",
    "conflicts": [
     {
      "publisher": "Ballotpedia",

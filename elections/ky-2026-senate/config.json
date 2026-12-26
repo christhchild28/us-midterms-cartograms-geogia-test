@@ -42,8 +42,8 @@
   "scale": 1
  },
  "text": {
-  "source": "Results: county returns as published by NBC News (from the Associated Press) on Nov 7, 2026, with about 99% of the expected vote counted statewide. Counts are unofficial until certified. Swing compares with the official 2022 U.S. Senate county results from the Kentucky State Board of Elections (two-party share). Residents: Census Bureau July 1, 2025 county estimates (Vintage 2025, table co-est2025-pop-21).",
-  "gif_source": "NBC News/AP county results, unofficial \u00b7 Census 2025"
+  "source": "Results: county results from the Associated Press, as published by NBC News, retrieved Dec 26, 2026. They add up exactly to the statewide totals from the Kentucky State Board of Elections, certified. Kentucky Party candidate Christopher Campbell (2.1% statewide) and write-ins are not shown. Swing compares with the official 2022 U.S. Senate county results from the Kentucky State Board of Elections (two-party share). Residents: Census Bureau July 1, 2025 county estimates (Vintage 2025, table co-est2025-pop-21).",
+  "gif_source": "AP county results, matching official state totals \u00b7 Census 2025"
  },
  "population": {
   "format": "csv",

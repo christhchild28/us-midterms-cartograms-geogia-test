@@ -33,6 +33,23 @@
    ],
    "exhaustive": true,
    "caveat": "Unofficial results, 44/44 counties; write-ins not counted"
+  },
+  {
+   "tier": 1,
+   "publisher": "Idaho Secretary of State",
+   "url": "https://results.voteidaho.gov/results/public/id/elections/nov2026",
+   "as_of": "2026-12-26",
+   "retrieved": "2026-12-26",
+   "total": 5,
+   "names": [
+    "Brad Little (Republican)",
+    "Terri Pickens (Democratic)",
+    "John Stegner (Independent)",
+    "Paul Sand (Libertarian)",
+    "Marvin Richardson (Constitution)"
+   ],
+   "exhaustive": true,
+   "caveat": "Final results; write-ins not counted"
   }
  ]
 }

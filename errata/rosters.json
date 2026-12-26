@@ -35,9 +35,9 @@
    "publisher": "Arkansas Secretary of State",
    "tier": 1,
    "confidence": "confirmed",
-   "as_of": "2026-11-12",
-   "retrieved": "2026-11-12",
-   "caveat": "Election night reporting site run for the Secretary of State",
+   "as_of": "2026-12-26",
+   "retrieved": "2026-12-26",
+   "caveat": "Final results; write-ins not counted",
    "conflicts": []
   },
   "ar-2026-senate": {
@@ -49,9 +49,9 @@
    "publisher": "Arkansas Secretary of State",
    "tier": 1,
    "confidence": "confirmed",
-   "as_of": "2026-11-12",
-   "retrieved": "2026-11-12",
-   "caveat": "Election night reporting site run for the Secretary of State",
+   "as_of": "2026-12-26",
+   "retrieved": "2026-12-26",
+   "caveat": "Final results; write-ins not counted",
    "conflicts": []
   },
   "az-2026-governor": {
@@ -90,13 +90,13 @@
     "Erik Underwood (Approval Voting)",
     "Greg Lopez (Unaffiliated)"
    ],
-   "src": "https://www.coloradosos.gov/pubs/elections/vote/generalCandidates.html",
+   "src": "https://www.sos.state.co.us/pubs/elections/Results/Archives.html",
    "publisher": "Colorado Secretary of State",
    "tier": 1,
    "confidence": "confirmed",
-   "as_of": "2026-09-15",
-   "retrieved": "2026-11-12",
-   "caveat": "Official certified candidate list.",
+   "as_of": "2026-12-26",
+   "retrieved": "2026-12-26",
+   "caveat": "Final results; write-ins not counted",
    "conflicts": []
   },
   "co-2026-senate": {
@@ -107,13 +107,13 @@
     "Blake Huber (Libertarian)",
     "Adam Withrow (Unity)"
    ],
-   "src": "https://www.coloradosos.gov/pubs/elections/vote/generalCandidates.html",
+   "src": "https://www.sos.state.co.us/pubs/elections/Results/Archives.html",
    "publisher": "Colorado Secretary of State",
    "tier": 1,
    "confidence": "confirmed",
-   "as_of": "2026-09-15",
-   "retrieved": "2026-11-12",
-   "caveat": "Official certified candidate list; write-in candidates are not counted.",
+   "as_of": "2026-12-26",
+   "retrieved": "2026-12-26",
+   "caveat": "Final results; write-ins not counted",
    "conflicts": []
   },
   "fl-2026-governor": {
@@ -217,9 +217,9 @@
    "publisher": "Idaho Secretary of State",
    "tier": 1,
    "confidence": "confirmed",
-   "as_of": "2026-11-10",
-   "retrieved": "2026-11-12",
-   "caveat": "Unofficial results, 44/44 counties; write-ins not counted",
+   "as_of": "2026-12-26",
+   "retrieved": "2026-12-26",
+   "caveat": "Final results; write-ins not counted",
    "conflicts": []
   },
   "id-2026-senate": {
@@ -232,9 +232,9 @@
    "publisher": "Idaho Secretary of State",
    "tier": 1,
    "confidence": "confirmed",
-   "as_of": "2026-11-10",
-   "retrieved": "2026-11-12",
-   "caveat": "Unofficial results, 44/44 counties",
+   "as_of": "2026-12-26",
+   "retrieved": "2026-12-26",
+   "caveat": "Final results; write-ins not counted",
    "conflicts": []
   },
   "il-2026-governor": {
@@ -282,13 +282,13 @@
    "omitted": [
     "Christopher Campbell (KEN)"
    ],
-   "src": "https://vrsws.sos.ky.gov/liveresults",
-   "publisher": "Kentucky Secretary of State",
+   "src": "https://elect.ky.gov/results/2020-2029/Documents/2026%20General%20Certification%20of%20Vote%20Totals%20Final.pdf",
+   "publisher": "Kentucky State Board of Elections",
    "tier": 1,
    "confidence": "confirmed",
-   "as_of": "2026-11-12",
-   "retrieved": "2026-11-12",
-   "caveat": "Unofficial results updated 11/12/2026 11:45 AM; write-ins not counted",
+   "as_of": "2026-12-26",
+   "retrieved": "2026-12-26",
+   "caveat": "Final results; write-ins not counted",
    "conflicts": []
   },
   "la-2026-senate": {
@@ -396,9 +396,9 @@
    "publisher": "Montana Secretary of State",
    "tier": 1,
    "confidence": "confirmed",
-   "as_of": "2026-11-12",
-   "retrieved": "2026-11-12",
-   "caveat": "Unofficial results, 728/728 precincts; one write-in not counted",
+   "as_of": "2026-12-26",
+   "retrieved": "2026-12-26",
+   "caveat": "Final results; write-ins not counted",
    "conflicts": []
   },
   "nc-2026-senate": {
@@ -429,13 +429,13 @@
     "Helene Neville",
     "Charles Tuttle"
    ],
-   "src": "https://vip.sos.nd.gov/candidatelist.aspx?eid=348",
+   "src": "https://resultsnd.sos.nd.gov/#election=348",
    "publisher": "North Dakota Secretary of State",
    "tier": 1,
    "confidence": "confirmed",
-   "as_of": "2026-11-12",
-   "retrieved": "2026-11-12",
-   "caveat": "2026 General Election Contest/Candidate List, Representative in Congress",
+   "as_of": "2026-12-26",
+   "retrieved": "2026-12-26",
+   "caveat": "Final results; write-ins not counted",
    "conflicts": []
   },
   "ne-2026-governor": {
@@ -448,9 +448,9 @@
    "publisher": "Nebraska Secretary of State",
    "tier": 1,
    "confidence": "confirmed",
-   "as_of": "2026-11-12",
-   "retrieved": "2026-11-12",
-   "caveat": "Unofficial results.",
+   "as_of": "2026-12-26",
+   "retrieved": "2026-12-26",
+   "caveat": "Final results; write-ins not counted",
    "conflicts": []
   },
   "ne-2026-senate": {
@@ -464,9 +464,9 @@
    "publisher": "Nebraska Secretary of State",
    "tier": 1,
    "confidence": "confirmed",
-   "as_of": "2026-11-12",
-   "retrieved": "2026-11-12",
-   "caveat": "Unofficial results; Mike Marvin suspended his campaign but stayed on the ballot.",
+   "as_of": "2026-12-26",
+   "retrieved": "2026-12-26",
+   "caveat": "Final results; write-ins not counted",
    "conflicts": [
     {
      "publisher": "Ballotpedia",
@@ -498,9 +498,9 @@
    "publisher": "New Mexico Secretary of State",
    "tier": 1,
    "confidence": "confirmed",
-   "as_of": "2026-11-06",
-   "retrieved": "2026-11-12",
-   "caveat": "Unofficial results updated 11/6/2026, 2204/2204 precincts",
+   "as_of": "2026-12-26",
+   "retrieved": "2026-12-26",
+   "caveat": "Final results; write-ins not counted",
    "conflicts": []
   },
   "nm-2026-senate": {
@@ -510,9 +510,9 @@
    "publisher": "New Mexico Secretary of State",
    "tier": 1,
    "confidence": "confirmed",
-   "as_of": "2026-11-06",
-   "retrieved": "2026-11-12",
-   "caveat": "Unofficial results updated 11/6/2026, 2204/2204 precincts",
+   "as_of": "2026-12-26",
+   "retrieved": "2026-12-26",
+   "caveat": "Final results; write-ins not counted",
    "conflicts": []
   },
   "nv-2026-governor": {
@@ -592,9 +592,9 @@
    "publisher": "Oklahoma State Election Board",
    "tier": 1,
    "confidence": "confirmed",
-   "as_of": "2026-11-12",
-   "retrieved": "2026-11-12",
-   "caveat": "Official results page, 1984 of 1984 precincts",
+   "as_of": "2026-12-26",
+   "retrieved": "2026-12-26",
+   "caveat": "Final results; write-ins not counted",
    "conflicts": []
   },
   "ok-2026-senate": {
@@ -608,9 +608,9 @@
    "publisher": "Oklahoma State Election Board",
    "tier": 1,
    "confidence": "confirmed",
-   "as_of": "2026-11-12",
-   "retrieved": "2026-11-12",
-   "caveat": "Official results page, 1984 of 1984 precincts",
+   "as_of": "2026-12-26",
+   "retrieved": "2026-12-26",
+   "caveat": "Final results; write-ins not counted",
    "conflicts": []
   },
   "or-2026-governor": {
@@ -700,9 +700,9 @@
    "publisher": "South Dakota Secretary of State",
    "tier": 1,
    "confidence": "confirmed",
-   "as_of": "2026-11-12",
-   "retrieved": "2026-11-12",
-   "caveat": "Unofficial results, 671/671 precincts",
+   "as_of": "2026-12-26",
+   "retrieved": "2026-12-26",
+   "caveat": "Final results; write-ins not counted",
    "conflicts": []
   },
   "sd-2026-senate": {
@@ -712,9 +712,9 @@
    "publisher": "South Dakota Secretary of State",
    "tier": 1,
    "confidence": "confirmed",
-   "as_of": "2026-11-12",
-   "retrieved": "2026-11-12",
-   "caveat": "Unofficial results, 671/671 precincts",
+   "as_of": "2026-12-26",
+   "retrieved": "2026-12-26",
+   "caveat": "Final results; write-ins not counted",
    "conflicts": []
   },
   "tn-2026-governor": {
@@ -788,13 +788,13 @@
   "wi-2026-governor": {
    "total": 2,
    "omitted": null,
-   "src": "https://elections.wi.gov/sites/default/files/documents/Candidates%20on%20Ballot%20By%20Election_November%203%202026%20General%20Election.pdf",
+   "src": "https://elections.wi.gov/election-result/november-3-2026-general-election-results",
    "publisher": "Wisconsin Elections Commission",
    "tier": 1,
    "confidence": "confirmed",
-   "as_of": "2026-11-12",
-   "retrieved": "2026-11-12",
-   "caveat": "Candidates on Ballot list: Total Number of GOVERNOR Candidates 2; write-ins not counted",
+   "as_of": "2026-12-26",
+   "retrieved": "2026-12-26",
+   "caveat": "Final results; write-ins not counted",
    "conflicts": [
     {
      "publisher": "Ballotpedia",
