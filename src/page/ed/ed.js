@@ -47,11 +47,12 @@
       ED.pr.forEach(function (rs) { rs.forEach(function (a) { var o = dz(a); for (var q = 0; q < o.length; q += 2) ad += (q ? 'L' : 'M') + (o[q] / ES).toFixed(4) + ',' + (o[q + 1] / ES).toFixed(4); ad += 'Z'; }); });
       mk('path', { 'class': 'edad', d: ad }, gA);
       hlh = mk('path', { 'class': 'hlh' }, gH); hlp = mk('path', { 'class': 'hlp' }, gH);
+      if (!ED.npartial) document.querySelectorAll('.edsw.part').forEach(function (e) { e.parentNode.style.display = 'none'; });   // final count: no partial precincts to explain
       document.getElementById('edcut').textContent = ED.partial; document.querySelector('.edcut2').textContent = ED.partial;
       var tk = document.getElementById('edticks'); tk.innerHTML = '<span>' + esc(META.b) + ' +60</span><span>Even</span><span>' + esc(META.a) + ' +60</span>'; document.getElementById('edticks2').innerHTML = '<span>' + esc(META.b) + ' +60</span><span>' + esc(META.a) + ' +60</span>';
       var nz = ED.nvotes;
-      document.getElementById('edstats').textContent = META.a + ' carried ' + fmt(cA) + ' of ' + fmt(nz) + ' ' + ED.plural + ' with votes counted, ' + META.b + ' carried ' + fmt(cB) + '. ' +
-        fmt(ED.npartial) + ' were under ' + ED.partial + '% reporting in this snapshot.';
+      document.getElementById('edstats').textContent = META.a + ' carried ' + fmt(cA) + ' of ' + fmt(nz) + ' ' + ED.plural + ' with votes counted, ' + META.b + ' carried ' + fmt(cB) + '.' +
+        (ED.npartial ? ' ' + fmt(ED.npartial) + ' were under ' + ED.partial + '% reporting in this snapshot.' : '');
     }
     function edRecolor() {
       if (!built) return;
@@ -116,7 +117,7 @@
     function cardHTML(i) {
       var a = ED.a[i], b = ED.b[i], t = a + b, pid = ED.par[i], cid = ED.lab[i], pc = ED.p[i] / 10, g = adAgg[pid];
       var rgb = t ? colorAt(M[i]) : null, col = t ? css(rgb) : 'var(--n)';
-      var title = ED.pl + ' ' + pid + ' · ' + ED.cl + ' ' + cid, sub = fmt(t) + ' votes · ' + Math.round(pc) + '% reporting';
+      var title = ED.pl + ' ' + pid + ' · ' + ED.cl + ' ' + cid, sub = fmt(t) + ' votes' + (ED.npartial ? ' · ' + Math.round(pc) + '% reporting' : '');
       var body = '';
       if (t) {
         var rows = [[META.a, a, a / t, css(stops.bm)], [META.b, b, b / t, css(stops.rm)]].sort(function (x, y) { return y[1] - x[1]; }).map(function (r, k) {
@@ -127,7 +128,7 @@
           '<table class="pn-t"><thead><tr><th>Candidate</th><th class="num">Votes</th><th class="num">Share</th></tr></thead><tbody>' + rows + '</tbody></table>';
         if (pc < ED.partial) body += '<p class="ednote">Only <b>' + Math.round(pc) + '%</b> of scanners had reported when this snapshot was taken, so this count is partial.</p>';
       } else {
-        body = '<p class="ednote" style="padding-top:6px">No votes were counted here in this snapshot. Its ' + esc(ED.pn) + ' overall: <b>' + esc(lead(g.a, g.b)) + '</b>.</p>';
+        body = '<p class="ednote" style="padding-top:6px">No votes were recorded here' + (ED.npartial ? ' in this snapshot' : '') + '. Its ' + esc(ED.pn) + ' overall: <b>' + esc(lead(g.a, g.b)) + '</b>.</p>';
       }
       return '<div class="pn-bar" style="background:' + col + '"></div>' +
         '<div class="pn-hd"><div style="min-width:0"><span class="pn-n">' + title + '</span><span class="pn-c">' + sub + '</span></div>' +

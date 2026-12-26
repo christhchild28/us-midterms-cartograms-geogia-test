@@ -71,8 +71,8 @@ Generated from the `elections/*/config.json` files on 2026-11-11. Candidate A us
 | New Mexico | Governor | Haaland vs Hull | NBC News / AP | 3,000 | [open](elections/nm-2026-governor/) |
 | New Mexico | Senate | Luján vs Marker | NBC News / AP | 3,000 | [open](elections/nm-2026-senate/) |
 | New York | Governor | Hochul vs Blakeman | New York State Board of Elections (certified) | 20,000 | [open](elections/ny-2026-governor/) |
-| New York City | Governor, by Assembly district | Hochul vs Blakeman | NYC BOE | 2,500 votes | [open](elections/nyc-ad-2026-governor/) |
-| New York City | Governor, by council district | Hochul vs Blakeman | NYC BOE | 2,500 votes | [open](elections/nyc-council-2026-governor/) |
+| New York City | Governor, by Assembly district | Hochul vs Blakeman | NYC BOE (final) | 2,500 votes | [open](elections/nyc-ad-2026-governor/) |
+| New York City | Governor, by council district | Hochul vs Blakeman | NYC BOE (final) | 2,500 votes | [open](elections/nyc-council-2026-governor/) |
 | North Carolina | Senate | Cooper vs Whatley | NBC News / AP | 10,000 | [open](elections/nc-2026-senate/) |
 | North Dakota | House (at-large) | Hammer vs Fedorchak | NBC News / AP | 2,000 | [open](elections/nd-2026-house/) |
 | Ohio | Governor | Acton vs Ramaswamy | Ohio Secretary of State (official) | 10,000 | [open](elections/oh-2026-governor/) |
@@ -94,7 +94,7 @@ Generated from the `elections/*/config.json` files on 2026-11-11. Candidate A us
 
 Notes:
 - **Independents.** Bodnar (Montana) and Osborn (Nebraska) are independents. They use a purple ramp and a `(I)` tag so that blue stays Democratic.
-- **NYC pages.** Hexagons are sized by votes cast (not residents) because Assembly and Council districts have near-equal population. Results are unofficial election-night numbers.
+- **NYC pages.** Hexagons are sized by votes cast (not residents) because Assembly and Council districts have near-equal population. Results are the Board of Elections' final election-district counts, dated Dec 1, 2026.
 - **Swing baselines differ by race** (2024 president, 2022 governor, 2022 or 2020 Senate, and so on). The page names the baseline. Swing compares the two-party share between different candidates and offices: it shows how far each party moved, not voters switching.
 
 ## Make a page for a new race

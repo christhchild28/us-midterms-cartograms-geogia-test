@@ -387,7 +387,7 @@ footer b{color:var(--ink)}
 <p class="kick">Good to know</p>
 <h2>Fine print</h2>
 <div class="fine">
-<p><b>Most counts are unofficial.</b> Many come from the Associated Press via NBC News, and can change once states certify them. Pages for Arizona, California, Illinois, Kansas, Louisiana, Mississippi, Nevada, New Jersey, New York, Ohio and Oregon use final state results, and so does Florida governor. The New York City pages still use election-night counts. Each page names its source.</p>
+<p><b>Most counts are unofficial.</b> Many come from the Associated Press via NBC News, and can change once states certify them. Pages for Arizona, California, Illinois, Kansas, Louisiana, Mississippi, Nevada, New Jersey, New York, Ohio and Oregon use final state results, and so does Florida governor. The New York City pages use final city counts. Each page names its source.</p>
 <p><b>Shares are two-party.</b> Each map compares the top two candidates. Independents and write-ins are left out.</p>
 <p><b>The People map bends the borders.</b> Each page reports how many real county borders survive. States with one giant city lose more, and evenly spread states like New Jersey keep almost all.</p>
 <p><b>Residents are Census estimates</b> for July 1, 2025, not voter counts.</p>
