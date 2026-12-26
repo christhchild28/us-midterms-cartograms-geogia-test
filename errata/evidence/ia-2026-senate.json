@@ -43,6 +43,21 @@
    ],
    "exhaustive": true,
    "caveat": "List last updated 8/14/2026"
+  },
+  {
+   "tier": 1,
+   "publisher": "Iowa Secretary of State",
+   "url": "https://electionresults.iowa.gov/IA/127077/",
+   "as_of": "2026-12-26",
+   "retrieved": "2026-12-26",
+   "total": 3,
+   "names": [
+    "Ashley Hinson (Republican)",
+    "Josh Turek (Democratic)",
+    "Thomas Laehn (Libertarian)"
+   ],
+   "exhaustive": true,
+   "caveat": "Certified results; write-ins not counted"
   }
  ]
 }

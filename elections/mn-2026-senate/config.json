@@ -42,8 +42,8 @@
   "scale": 1
  },
  "text": {
-  "source": "Results: county returns as published by NBC News (from the Associated Press) on Nov 9, 2026, with about 99% of the expected vote counted. Counts are unofficial until certified. Swing compares with the 2024 presidential county results (two-party share, NBC News/AP). Residents: Census Bureau July 1, 2025 county estimates (Vintage 2025).",
-  "gif_source": "NBC News/AP county results, unofficial \u00b7 Census 2025"
+  "source": "Results: official county results from the Minnesota Secretary of State, certified Nov 19, 2026, retrieved Dec 26, 2026. Independent Marisa Simonetti (1.5% statewide), Libertarian Rebecca Whiting (1.1%) and write-ins are not shown. Swing compares with the 2024 presidential county results (two-party share, NBC News/AP). Residents: Census Bureau July 1, 2025 county estimates (Vintage 2025).",
+  "gif_source": "Minnesota Secretary of State, certified \u00b7 Census 2025"
  },
  "population": {
   "format": "csv",

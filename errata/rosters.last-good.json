@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-24",
+ "checked": "2026-12-26",
  "note": "Derived from errata/evidence by src/roster_resolve.py. Do not edit by hand.",
  "races": {
   "al-2026-governor": {
@@ -156,9 +156,9 @@
    "publisher": "Georgia Secretary of State",
    "tier": 1,
    "confidence": "confirmed",
-   "as_of": "2026-11-12",
-   "retrieved": "2026-11-12",
-   "caveat": "Election-night results, 159/159 localities",
+   "as_of": "2026-12-26",
+   "retrieved": "2026-12-26",
+   "caveat": "Official results",
    "conflicts": []
   },
   "ga-2026-senate": {
@@ -168,9 +168,9 @@
    "publisher": "Georgia Secretary of State",
    "tier": 1,
    "confidence": "confirmed",
-   "as_of": "2026-11-12",
-   "retrieved": "2026-11-12",
-   "caveat": "Election-night results, 159/159 localities",
+   "as_of": "2026-12-26",
+   "retrieved": "2026-12-26",
+   "caveat": "Official results",
    "conflicts": [
     {
      "publisher": "Ballotpedia",
@@ -310,12 +310,13 @@
     "Donna Brandenburg (U.S. Taxpayers)",
     "Douglas Campbell (Green)"
    ],
-   "src": "https://mi-boe.entellitrak.com/etk-mi-boe-prod/page.request.do?page=page.miboePublicReport&electionType=GEN&electionYear=2026",
-   "publisher": "Michigan Department of State",
+   "src": "https://mvic.sos.state.mi.us/votehistory/Index",
+   "publisher": "Michigan Secretary of State",
    "tier": 1,
    "confidence": "confirmed",
-   "as_of": "2026-11-12",
-   "retrieved": "2026-11-12",
+   "as_of": "2026-12-26",
+   "retrieved": "2026-12-26",
+   "caveat": "Certified results; write-ins not counted",
    "conflicts": [
     {
      "publisher": "Ballotpedia",
@@ -333,12 +334,13 @@
     "Douglas Marsh (Green)",
     "Walter Kristy (Natural Law)"
    ],
-   "src": "https://mi-boe.entellitrak.com/etk-mi-boe-prod/page.request.do?page=page.miboePublicReport&electionType=GEN&electionYear=2026",
-   "publisher": "Michigan Department of State",
+   "src": "https://mvic.sos.state.mi.us/votehistory/Index",
+   "publisher": "Michigan Secretary of State",
    "tier": 1,
    "confidence": "confirmed",
-   "as_of": "2026-11-12",
-   "retrieved": "2026-11-12",
+   "as_of": "2026-12-26",
+   "retrieved": "2026-12-26",
+   "caveat": "Certified results; write-ins not counted",
    "conflicts": []
   },
   "mn-2026-governor": {
@@ -649,9 +651,9 @@
    "publisher": "Pennsylvania Department of State",
    "tier": 1,
    "confidence": "confirmed",
-   "as_of": "2026-11-12",
-   "retrieved": "2026-11-12",
-   "caveat": "Unofficial returns",
+   "as_of": "2026-12-26",
+   "retrieved": "2026-12-26",
+   "caveat": "Official returns",
    "conflicts": []
   },
   "sc-2026-governor": {
@@ -767,13 +769,13 @@
    "omitted": [
     "Ted Brown (LIB)"
    ],
-   "src": "https://electionresults.sos.state.tx.us/results.html",
+   "src": "https://www.sos.texas.gov/sites/default/files/form-library/documents/county-by-county-canvass-report-nov-3-2026-general-elec.pdf",
    "publisher": "Texas Secretary of State",
    "tier": 1,
    "confidence": "confirmed",
-   "as_of": "2026-11-12",
-   "retrieved": "2026-11-12",
-   "caveat": "Official ballot: Paxton, Talarico, Brown; 4 certified write-ins not counted",
+   "as_of": "2026-12-26",
+   "retrieved": "2026-12-26",
+   "caveat": "Official canvass; 4 certified write-ins not counted",
    "conflicts": [
     {
      "publisher": "Ballotpedia",

@@ -8,7 +8,7 @@ Interactive county maps that show election results two ways: by land area, and b
 
 - This is **version 1**. It is frozen on the `v1-final` branch. A second, stricter version (typed data model, stable unit IDs, stronger checks) is planned in a separate repository.
 - **54 pages** are built, one per race (listed below). One more race, Virginia Senate, has a config and data but **no page**: the layout step stalls on its 133 counties and independent cities.
-- All results are **unofficial** unless a page says otherwise. Each page names its source and the date of its numbers in the footer. Two races (Kansas governor, Mississippi Senate) were uncalled when first built; both were updated after they were called, so no page now says "leads".
+- Results marked "certified", "official" or "final" in the table's Source column are final. All others are **unofficial** early-November counts. Each page names its source and the date of its numbers in the footer. Two races (Kansas governor, Mississippi Senate) were uncalled when first built; both were updated after they were called, so no page now says "leads".
 - The scheduled results refresh on Dec 12 can still add commits to `main`.
 
 ## What a page shows
@@ -53,15 +53,15 @@ Generated from the `elections/*/config.json` files on 2026-11-11. Candidate A us
 | Idaho | Senate | Achilles vs Risch | NBC News / AP | 5,000 | [open](elections/id-2026-senate/) |
 | Illinois | Governor | Pritzker vs Bailey | Illinois State Board of Elections (certified) | 10,000 | [open](elections/il-2026-governor/) |
 | Illinois | Senate | Stratton vs Tracy | Illinois State Board of Elections (certified) | 10,000 | [open](elections/il-2026-senate/) |
-| Iowa | Governor | Sand vs Lahn | NBC News / AP | 10,000 | [open](elections/ia-2026-governor/) |
-| Iowa | Senate | Turek vs Hinson | NBC News / AP | 10,000 | [open](elections/ia-2026-senate/) |
+| Iowa | Governor | Sand vs Lahn | Iowa SoS (certified) | 10,000 | [open](elections/ia-2026-governor/) |
+| Iowa | Senate | Turek vs Hinson | Iowa SoS (certified) | 10,000 | [open](elections/ia-2026-senate/) |
 | Kansas | Governor | Holscher vs Masterson | Kansas Secretary of State (certified) | 3,000 | [open](elections/ks-2026-governor/) |
 | Kentucky | Senate | Booker vs Barr | NBC News / AP | 5,000 | [open](elections/ky-2026-senate/) |
 | Louisiana | Senate | Davis vs Letlow | Louisiana Secretary of State (official) | 5,000 | [open](elections/la-2026-senate/) |
 | Michigan | Governor | Benson vs James | Michigan SoS (certified) | 10,000 | [open](elections/mi-2026-governor/) |
 | Michigan | Senate | El-Sayed vs Rogers | Michigan SoS (certified) | 10,000 | [open](elections/mi-2026-senate/) |
-| Minnesota | Governor | Klobuchar vs Demuth | NBC News / AP | 10,000 | [open](elections/mn-2026-governor/) |
-| Minnesota | Senate | Flanagan vs Tafoya | NBC News / AP | 10,000 | [open](elections/mn-2026-senate/) |
+| Minnesota | Governor | Klobuchar vs Demuth | Minnesota SoS (certified) | 10,000 | [open](elections/mn-2026-governor/) |
+| Minnesota | Senate | Flanagan vs Tafoya | Minnesota SoS (certified) | 10,000 | [open](elections/mn-2026-senate/) |
 | Mississippi | Senate | Colom vs Hyde-Smith | Mississippi Secretary of State (certified) | 3,000 | [open](elections/ms-2026-senate/) |
 | Montana | Senate | Bodnar vs Alme | NBC News / AP | 10,000 | [open](elections/mt-2026-senate/) |
 | Nebraska | Governor | Walz vs Pillen | NBC News / AP | 10,000 | [open](elections/ne-2026-governor/) |
@@ -73,7 +73,7 @@ Generated from the `elections/*/config.json` files on 2026-11-11. Candidate A us
 | New York | Governor | Hochul vs Blakeman | New York State Board of Elections (certified) | 20,000 | [open](elections/ny-2026-governor/) |
 | New York City | Governor, by Assembly district | Hochul vs Blakeman | NYC BOE (final) | 2,500 votes | [open](elections/nyc-ad-2026-governor/) |
 | New York City | Governor, by council district | Hochul vs Blakeman | NYC BOE (final) | 2,500 votes | [open](elections/nyc-council-2026-governor/) |
-| North Carolina | Senate | Cooper vs Whatley | NBC News / AP | 10,000 | [open](elections/nc-2026-senate/) |
+| North Carolina | Senate | Cooper vs Whatley | North Carolina SBE (certified) | 10,000 | [open](elections/nc-2026-senate/) |
 | North Dakota | House (at-large) | Hammer vs Fedorchak | NBC News / AP | 2,000 | [open](elections/nd-2026-house/) |
 | Ohio | Governor | Acton vs Ramaswamy | Ohio Secretary of State (official) | 10,000 | [open](elections/oh-2026-governor/) |
 | Oklahoma | Governor | Munson vs Mazzei | NBC News / AP | 5,000 | [open](elections/ok-2026-governor/) |
@@ -81,8 +81,8 @@ Generated from the `elections/*/config.json` files on 2026-11-11. Candidate A us
 | Oregon | Governor | Kotek vs Drazan | Oregon Secretary of State (official) | 10,000 | [open](elections/or-2026-governor/) |
 | Oregon | Senate | Merkley vs Smith | Oregon Secretary of State (official) | 10,000 | [open](elections/or-2026-senate/) |
 | Pennsylvania | Governor | Shapiro vs Garrity | Pennsylvania DoS (certified) | 10,000 | [open](elections/pa-2026-governor/) |
-| South Carolina | Governor | Johnson vs Wilson | NBC News / AP | 10,000 | [open](elections/sc-2026-governor/) |
-| South Carolina | Senate | Andrews vs Graham | NBC News / AP | 10,000 | [open](elections/sc-2026-senate/) |
+| South Carolina | Governor | Johnson vs Wilson | South Carolina Election Commission (official) | 10,000 | [open](elections/sc-2026-governor/) |
+| South Carolina | Senate | Andrews vs Graham | South Carolina Election Commission (official) | 10,000 | [open](elections/sc-2026-senate/) |
 | South Dakota | Governor | Ahlers vs Rhoden | NBC News / AP | 10,000 | [open](elections/sd-2026-governor/) |
 | South Dakota | Senate | Bengs vs Rounds | NBC News / AP | 10,000 | [open](elections/sd-2026-senate/) |
 | Tennessee | Governor | Green vs Blackburn | NBC News / AP | 10,000 | [open](elections/tn-2026-governor/) |
@@ -206,7 +206,7 @@ Python 3 with `numpy`, `scipy`, `shapely` and `Pillow` (last run with Python 3.1
 
 ## Data and credits
 
-- **Results** are county returns as listed in the table's Source column: NBC News (from the Associated Press) for most states, and state or local offices, the Atlanta Journal-Constitution and the Texas Tribune for the others. Counts are unofficial until certified.
+- **Results** are county returns as listed in the table's Source column: state and city election offices for the races marked "certified", "official" or "final", and NBC News (from the Associated Press) for the others, which are still unofficial counts.
 - **Residents:** Census Bureau July 1, 2025 county estimates (Vintage 2025), as supplied in each race's `population.csv`.
 - **Earlier races for Swing:** the county results named in each page's footer.
 

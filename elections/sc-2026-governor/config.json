@@ -42,8 +42,8 @@
   "scale": 1
  },
  "text": {
-  "source": "Results: county returns as published by NBC News (from the Associated Press) on Nov 9, 2026, with 97% to 99% of the expected vote counted. Counts are unofficial until certified. Swing compares with the 2024 presidential county results (two-party share, NBC News/AP). Residents: Census Bureau July 1, 2025 county estimates (Vintage 2025).",
-  "gif_source": "NBC News/AP county results, unofficial \u00b7 Census 2025"
+  "source": "Results: official county results from the South Carolina Election Commission, last updated Nov 10, 2026, retrieved Dec 26, 2026. Michael Addison of the United Citizens Party (0.8% statewide), Green candidate Walid Hakim (0.4%) and write-ins are not shown. Swing compares with the 2024 presidential county results (two-party share, NBC News/AP). Residents: Census Bureau July 1, 2025 county estimates (Vintage 2025).",
+  "gif_source": "South Carolina Election Commission, official \u00b7 Census 2025"
  },
  "population": {
   "format": "csv",

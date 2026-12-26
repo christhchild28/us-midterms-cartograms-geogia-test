@@ -42,8 +42,8 @@
   "scale": 1
  },
  "text": {
-  "source": "Results: county returns as published by NBC News (from the Associated Press) on Nov 7, 2026, with about 99% of the expected vote counted statewide. Counts are unofficial until certified. Swing compares with the official 2022 U.S. Senate county results from the North Carolina State Board of Elections (two-party share). Residents: Census Bureau July 1, 2025 county estimates (Vintage 2025, table co-est2025-pop-37).",
-  "gif_source": "NBC News/AP county results, unofficial \u00b7 Census 2025"
+  "source": "Results: official county results from the North Carolina State Board of Elections, certified Nov 24, 2026, retrieved Dec 26, 2026. Libertarian Shannon Bray (1.3% statewide) and Green candidate Michael Dublin (0.9%) are not shown. Swing compares with the official 2022 U.S. Senate county results from the North Carolina State Board of Elections (two-party share). Residents: Census Bureau July 1, 2025 county estimates (Vintage 2025, table co-est2025-pop-37).",
+  "gif_source": "NC State Board of Elections, certified \u00b7 Census 2025"
  },
  "population": {
   "format": "csv",

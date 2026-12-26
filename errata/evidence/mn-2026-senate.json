@@ -31,6 +31,22 @@
    ],
    "exhaustive": true,
    "caveat": "Unofficial results as of 11/9/2026; write-ins not counted"
+  },
+  {
+   "tier": 1,
+   "publisher": "Minnesota Secretary of State",
+   "url": "https://electionresults.sos.mn.gov/",
+   "as_of": "2026-12-26",
+   "retrieved": "2026-12-26",
+   "total": 4,
+   "names": [
+    "Peggy Flanagan (DFL)",
+    "Michele Tafoya (Republican)",
+    "Marisa Simonetti (Independent)",
+    "Rebecca Whiting (Libertarian)"
+   ],
+   "exhaustive": true,
+   "caveat": "Certified results; write-ins not counted"
   }
  ]
 }
