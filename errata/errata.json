@@ -330,6 +330,22 @@
    "done": "The note now gives his party as Libertarian. The map data was not affected by this error.",
    "prevent": "Party labels in source notes are checked against the state's official results when a page is refreshed.",
    "kind": "error"
+  },
+  {
+   "id": "E-2026-015",
+   "date": "2026-12-26",
+   "severity": "S2",
+   "status": "corrected",
+   "races": [
+    "id-2026-senate",
+    "sd-2026-senate"
+   ],
+   "found_by": "certified results refresh",
+   "title": "Idaho and South Dakota Senate: two independents were shown as Democrats",
+   "wrong": "Todd Achilles (Idaho) and Brian Bengs (South Dakota) ran as independents. Their pages and share GIFs labelled them (D) and used Democratic blue.",
+   "done": "Both are now labelled (I) and shown in purple, as on the Montana and Nebraska Senate pages. The vote counts were not affected by this error.",
+   "prevent": "Each page's party labels are compared with its state candidate list during a refresh.",
+   "kind": "error"
   }
  ],
  "email_live": false,

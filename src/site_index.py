@@ -361,7 +361,7 @@ footer b{color:var(--ink)}
 <div class="ramp"></div>
 <div class="ticks"><span>Republican +60</span><span>Even</span><span>Democrat +60</span></div>
 <div class="sw"><div><i style="background:var(--rd)"></i>Rep.<br>+60</div><div><i style="background:var(--rm)"></i>Rep.<br>+30</div><div><i style="background:var(--n)"></i>Even</div><div><i style="background:var(--bm)"></i>Dem.<br>+30</div><div><i style="background:var(--bd)"></i>Dem.<br>+60</div></div>
-<p class="cap" style="margin:10px 0 0">Blue is the Democratic candidate and red is the Republican. Gray is a toss-up. The stronger the color, the bigger the winner's lead in that county. Each page's legend names the two candidates.</p>
+<p class="cap" style="margin:10px 0 0">Blue is the Democratic candidate, red is the Republican and purple is an independent. Gray is a toss-up. The stronger the color, the bigger the winner's lead in that county. Each page's legend names the two candidates.</p>
 </div>
 <div class="fig" style="margin-top:12px">
 <h3 style="margin:0 0 8px;font-size:16px">Swing: change since the last comparable race</h3>
@@ -388,7 +388,7 @@ footer b{color:var(--ink)}
 <h2>Fine print</h2>
 <div class="fine">
 <p><b>A few counts are unofficial.</b> The pages for Alabama, Tennessee and Wyoming, and the Florida Senate page, use early-November counts from the Associated Press via NBC News. These can differ slightly from the certified results. All other state pages use final results, and the New York City pages use final city counts. Each page names its source.</p>
-<p><b>Shares are two-party.</b> Each map compares the top two candidates. Independents and write-ins are left out.</p>
+<p><b>Shares are two-party.</b> Each map compares the top two candidates. All other candidates and write-ins are left out.</p>
 <p><b>The People map bends the borders.</b> Each page reports how many real county borders survive. States with one giant city lose more, and evenly spread states like New Jersey keep almost all.</p>
 <p><b>Residents are Census estimates</b> for July 1, 2025, not voter counts.</p>
 </div>

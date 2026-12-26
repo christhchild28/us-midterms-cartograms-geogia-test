@@ -4,6 +4,16 @@ Generated from `errata/errata.json`. Do not edit by hand.
 
 - 2026-11-12: Page banners for roster gaps were removed. Every page still shows the "On the ballot" card with the full count, and each gap is still listed here. Banners return for any entry that sets banner or is S1 and open.
 
+## E-2026-015 Idaho and South Dakota Senate: two independents were shown as Democrats
+
+2026-12-26 · Corrected (S2, corrections) · pages: id-2026-senate, sd-2026-senate
+
+**Wrong.** Todd Achilles (Idaho) and Brian Bengs (South Dakota) ran as independents. Their pages and share GIFs labelled them (D) and used Democratic blue.
+
+**Done.** Both are now labelled (I) and shown in purple, as on the Montana and Nebraska Senate pages. The vote counts were not affected by this error.
+
+**Catch.** Each page's party labels are compared with its state candidate list during a refresh.
+
 ## E-2026-014 Texas Senate: Ted Brown was given the wrong party
 
 2026-12-26 · Corrected (S2, corrections) · pages: tx-2026-senate
